@@ -1,0 +1,344 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{459EDCC5-240E-A2BC-1330-B5B2326B679C}|DocumentService.Application\\DocumentService.Application.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\documentservice\\documentservice.application\\mapping\\mappingconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{459EDCC5-240E-A2BC-1330-B5B2326B679C}|DocumentService.Application\\DocumentService.Application.csproj|solutionrelative:documentservice.application\\mapping\\mappingconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08BD5A6C-1AA0-4F48-A5C4-74A5C3483561}|DocumentService.Infrastructure\\DocumentService.Infrastructure.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\documentservice\\documentservice.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08BD5A6C-1AA0-4F48-A5C4-74A5C3483561}|DocumentService.Infrastructure\\DocumentService.Infrastructure.csproj|solutionrelative:documentservice.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22FB5245-91C4-7667-B958-D27495A38CBD}|DocumentService\\DocumentService.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\documentservice\\documentservice\\controllers\\documentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22FB5245-91C4-7667-B958-D27495A38CBD}|DocumentService\\DocumentService.csproj|solutionrelative:documentservice\\controllers\\documentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22FB5245-91C4-7667-B958-D27495A38CBD}|DocumentService\\DocumentService.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\documentservice\\documentservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{22FB5245-91C4-7667-B958-D27495A38CBD}|DocumentService\\DocumentService.csproj|solutionrelative:documentservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08BD5A6C-1AA0-4F48-A5C4-74A5C3483561}|DocumentService.Infrastructure\\DocumentService.Infrastructure.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\documentservice\\documentservice.infrastructure\\service\\documentsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08BD5A6C-1AA0-4F48-A5C4-74A5C3483561}|DocumentService.Infrastructure\\DocumentService.Infrastructure.csproj|solutionrelative:documentservice.infrastructure\\service\\documentsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08BD5A6C-1AA0-4F48-A5C4-74A5C3483561}|DocumentService.Infrastructure\\DocumentService.Infrastructure.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\documentservice\\documentservice.infrastructure\\service\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08BD5A6C-1AA0-4F48-A5C4-74A5C3483561}|DocumentService.Infrastructure\\DocumentService.Infrastructure.csproj|solutionrelative:documentservice.infrastructure\\service\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26973652-9EA0-4AC1-8E18-A3DBD1FE2602}|DocumentService.Domain\\DocumentService.Domain.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\documentservice\\documentservice.domain\\models\\documents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26973652-9EA0-4AC1-8E18-A3DBD1FE2602}|DocumentService.Domain\\DocumentService.Domain.csproj|solutionrelative:documentservice.domain\\models\\documents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{459EDCC5-240E-A2BC-1330-B5B2326B679C}|DocumentService.Application\\DocumentService.Application.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\documentservice\\documentservice.application\\dto\\documentsdto2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{459EDCC5-240E-A2BC-1330-B5B2326B679C}|DocumentService.Application\\DocumentService.Application.csproj|solutionrelative:documentservice.application\\dto\\documentsdto2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22FB5245-91C4-7667-B958-D27495A38CBD}|DocumentService\\DocumentService.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\documentservice\\documentservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22FB5245-91C4-7667-B958-D27495A38CBD}|DocumentService\\DocumentService.csproj|solutionrelative:documentservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{459EDCC5-240E-A2BC-1330-B5B2326B679C}|DocumentService.Application\\DocumentService.Application.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\documentservice\\documentservice.application\\interface\\idocumentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{459EDCC5-240E-A2BC-1330-B5B2326B679C}|DocumentService.Application\\DocumentService.Application.csproj|solutionrelative:documentservice.application\\interface\\idocumentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{459EDCC5-240E-A2BC-1330-B5B2326B679C}|DocumentService.Application\\DocumentService.Application.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\documentservice\\documentservice.application\\dto\\updatedocumentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{459EDCC5-240E-A2BC-1330-B5B2326B679C}|DocumentService.Application\\DocumentService.Application.csproj|solutionrelative:documentservice.application\\dto\\updatedocumentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{459EDCC5-240E-A2BC-1330-B5B2326B679C}|DocumentService.Application\\DocumentService.Application.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\documentservice\\documentservice.application\\dto\\documentsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{459EDCC5-240E-A2BC-1330-B5B2326B679C}|DocumentService.Application\\DocumentService.Application.csproj|solutionrelative:documentservice.application\\dto\\documentsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{459EDCC5-240E-A2BC-1330-B5B2326B679C}|DocumentService.Application\\DocumentService.Application.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\documentservice\\documentservice.application\\interface\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{459EDCC5-240E-A2BC-1330-B5B2326B679C}|DocumentService.Application\\DocumentService.Application.csproj|solutionrelative:documentservice.application\\interface\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08BD5A6C-1AA0-4F48-A5C4-74A5C3483561}|DocumentService.Infrastructure\\DocumentService.Infrastructure.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\documentservice\\documentservice.infrastructure\\service\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08BD5A6C-1AA0-4F48-A5C4-74A5C3483561}|DocumentService.Infrastructure\\DocumentService.Infrastructure.csproj|solutionrelative:documentservice.infrastructure\\service\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 33,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Documents.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Domain\\Models\\Documents.cs",
+              "RelativeDocumentMoniker": "DocumentService.Domain\\Models\\Documents.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Domain\\Models\\Documents.cs",
+              "RelativeToolTip": "DocumentService.Domain\\Models\\Documents.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAYwB8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T04:23:28.258Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DocumentsDTO.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Application\\DTO\\DocumentsDTO.cs",
+              "RelativeDocumentMoniker": "DocumentService.Application\\DTO\\DocumentsDTO.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Application\\DTO\\DocumentsDTO.cs",
+              "RelativeToolTip": "DocumentService.Application\\DTO\\DocumentsDTO.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwBEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T04:25:06.12Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IDocumentService.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Application\\Interface\\IDocumentService.cs",
+              "RelativeDocumentMoniker": "DocumentService.Application\\Interface\\IDocumentService.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Application\\Interface\\IDocumentService.cs",
+              "RelativeToolTip": "DocumentService.Application\\Interface\\IDocumentService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAASwAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T04:24:46.138Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DocumentsService.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Infrastructure\\Service\\DocumentsService.cs",
+              "RelativeDocumentMoniker": "DocumentService.Infrastructure\\Service\\DocumentsService.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Infrastructure\\Service\\DocumentsService.cs",
+              "RelativeToolTip": "DocumentService.Infrastructure\\Service\\DocumentsService.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAwwJQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T04:24:32.069Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DocumentController.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService\\Controllers\\DocumentController.cs",
+              "RelativeDocumentMoniker": "DocumentService\\Controllers\\DocumentController.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService\\Controllers\\DocumentController.cs",
+              "RelativeToolTip": "DocumentService\\Controllers\\DocumentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T05:01:38.832Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "DocumentService.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "DocumentService.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T04:13:00.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f53-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DocumentsDTO2.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Application\\DTO\\DocumentsDTO2.cs",
+              "RelativeDocumentMoniker": "DocumentService.Application\\DTO\\DocumentsDTO2.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Application\\DTO\\DocumentsDTO2.cs",
+              "RelativeToolTip": "DocumentService.Application\\DTO\\DocumentsDTO2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T09:02:36.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService\\appsettings.json",
+              "RelativeDocumentMoniker": "DocumentService\\appsettings.json",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService\\appsettings.json",
+              "RelativeToolTip": "DocumentService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-25T04:52:00.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UpdateDocumentDTO.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Application\\DTO\\UpdateDocumentDTO.cs",
+              "RelativeDocumentMoniker": "DocumentService.Application\\DTO\\UpdateDocumentDTO.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Application\\DTO\\UpdateDocumentDTO.cs",
+              "RelativeToolTip": "DocumentService.Application\\DTO\\UpdateDocumentDTO.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T09:34:22.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FileService.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Infrastructure\\Service\\FileService.cs",
+              "RelativeDocumentMoniker": "DocumentService.Infrastructure\\Service\\FileService.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Infrastructure\\Service\\FileService.cs",
+              "RelativeToolTip": "DocumentService.Infrastructure\\Service\\FileService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwB4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T08:15:52.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IFileService.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Application\\Interface\\IFileService.cs",
+              "RelativeDocumentMoniker": "DocumentService.Application\\Interface\\IFileService.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Application\\Interface\\IFileService.cs",
+              "RelativeToolTip": "DocumentService.Application\\Interface\\IFileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T08:12:19.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Infrastructure\\Service\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "DocumentService.Infrastructure\\Service\\ApiResponse.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Infrastructure\\Service\\ApiResponse.cs",
+              "RelativeToolTip": "DocumentService.Infrastructure\\Service\\ApiResponse.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAuwCgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:16:49.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService\\Program.cs",
+              "RelativeDocumentMoniker": "DocumentService\\Program.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService\\Program.cs",
+              "RelativeToolTip": "DocumentService\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAwAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T04:31:26.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MappingConfig.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Application\\Mapping\\MappingConfig.cs",
+              "RelativeDocumentMoniker": "DocumentService.Application\\Mapping\\MappingConfig.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\DocumentService\\DocumentService.Application\\Mapping\\MappingConfig.cs",
+              "RelativeToolTip": "DocumentService.Application\\Mapping\\MappingConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T04:25:24.839Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 628,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

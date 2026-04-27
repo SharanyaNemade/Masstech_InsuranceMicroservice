@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DocumentService.Application/DocumentService.Application.csproj" />
+  <Project Path="DocumentService.Domain/DocumentService.Domain.csproj" Id="26973652-9ea0-4ac1-8e18-a3dbd1fe2602" />
+  <Project Path="DocumentService.Infrastructure/DocumentService.Infrastructure.csproj" Id="08bd5a6c-1aa0-4f48-a5c4-74a5c3483561" />
+  <Project Path="DocumentService/DocumentService.csproj" />
+</Solution>

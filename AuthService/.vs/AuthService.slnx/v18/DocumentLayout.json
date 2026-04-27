@@ -1,0 +1,382 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A96D0E77-0230-4D60-A961-5A989DE2BA7F}|AuthService.Infrastructure\\AuthService.Infrastructure.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\authservice\\authservice.infrastructure\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A96D0E77-0230-4D60-A961-5A989DE2BA7F}|AuthService.Infrastructure\\AuthService.Infrastructure.csproj|solutionrelative:authservice.infrastructure\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10C665EA-393A-4595-989D-688A77D42635}|AuthService\\AuthService.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\authservice\\authservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10C665EA-393A-4595-989D-688A77D42635}|AuthService\\AuthService.csproj|solutionrelative:authservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2495CADA-9D96-4877-91A4-53136A754C4A}|AuthService.Application\\AuthService.Application.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\authservice\\authservice.application\\interface\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2495CADA-9D96-4877-91A4-53136A754C4A}|AuthService.Application\\AuthService.Application.csproj|solutionrelative:authservice.application\\interface\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A96D0E77-0230-4D60-A961-5A989DE2BA7F}|AuthService.Infrastructure\\AuthService.Infrastructure.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\authservice\\authservice.infrastructure\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A96D0E77-0230-4D60-A961-5A989DE2BA7F}|AuthService.Infrastructure\\AuthService.Infrastructure.csproj|solutionrelative:authservice.infrastructure\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E860ABB-14D4-40FB-A797-BE42F1FFC62E}|AuthService.Domain\\AuthService.Domain.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\authservice\\authservice.domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E860ABB-14D4-40FB-A797-BE42F1FFC62E}|AuthService.Domain\\AuthService.Domain.csproj|solutionrelative:authservice.domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2495CADA-9D96-4877-91A4-53136A754C4A}|AuthService.Application\\AuthService.Application.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\authservice\\authservice.application\\interface\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2495CADA-9D96-4877-91A4-53136A754C4A}|AuthService.Application\\AuthService.Application.csproj|solutionrelative:authservice.application\\interface\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2495CADA-9D96-4877-91A4-53136A754C4A}|AuthService.Application\\AuthService.Application.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\authservice\\authservice.application\\dto\\registeruserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2495CADA-9D96-4877-91A4-53136A754C4A}|AuthService.Application\\AuthService.Application.csproj|solutionrelative:authservice.application\\dto\\registeruserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2495CADA-9D96-4877-91A4-53136A754C4A}|AuthService.Application\\AuthService.Application.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\authservice\\authservice.application\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2495CADA-9D96-4877-91A4-53136A754C4A}|AuthService.Application\\AuthService.Application.csproj|solutionrelative:authservice.application\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2495CADA-9D96-4877-91A4-53136A754C4A}|AuthService.Application\\AuthService.Application.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\authservice\\authservice.application\\dto\\fetchuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2495CADA-9D96-4877-91A4-53136A754C4A}|AuthService.Application\\AuthService.Application.csproj|solutionrelative:authservice.application\\dto\\fetchuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10C665EA-393A-4595-989D-688A77D42635}|AuthService\\AuthService.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\authservice\\authservice\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10C665EA-393A-4595-989D-688A77D42635}|AuthService\\AuthService.csproj|solutionrelative:authservice\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10C665EA-393A-4595-989D-688A77D42635}|AuthService\\AuthService.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\authservice\\authservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{10C665EA-393A-4595-989D-688A77D42635}|AuthService\\AuthService.csproj|solutionrelative:authservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A96D0E77-0230-4D60-A961-5A989DE2BA7F}|AuthService.Infrastructure\\AuthService.Infrastructure.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\authservice\\authservice.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A96D0E77-0230-4D60-A961-5A989DE2BA7F}|AuthService.Infrastructure\\AuthService.Infrastructure.csproj|solutionrelative:authservice.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2495CADA-9D96-4877-91A4-53136A754C4A}|AuthService.Application\\AuthService.Application.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\authservice\\authservice.application\\dto\\verifyotpdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2495CADA-9D96-4877-91A4-53136A754C4A}|AuthService.Application\\AuthService.Application.csproj|solutionrelative:authservice.application\\dto\\verifyotpdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2495CADA-9D96-4877-91A4-53136A754C4A}|AuthService.Application\\AuthService.Application.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\authservice\\authservice.application\\mapping\\mappingconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2495CADA-9D96-4877-91A4-53136A754C4A}|AuthService.Application\\AuthService.Application.csproj|solutionrelative:authservice.application\\mapping\\mappingconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2495CADA-9D96-4877-91A4-53136A754C4A}|AuthService.Application\\AuthService.Application.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\authservice\\authservice.application\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2495CADA-9D96-4877-91A4-53136A754C4A}|AuthService.Application\\AuthService.Application.csproj|solutionrelative:authservice.application\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A96D0E77-0230-4D60-A961-5A989DE2BA7F}|AuthService.Infrastructure\\AuthService.Infrastructure.csproj|d:\\sharanyanemade_dotnet\\insurance\\insurance2\\authservice\\authservice.infrastructure\\services\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A96D0E77-0230-4D60-A961-5A989DE2BA7F}|AuthService.Infrastructure\\AuthService.Infrastructure.csproj|solutionrelative:authservice.infrastructure\\services\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 24,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f53-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FetchUserDTO.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Application\\DTO\\FetchUserDTO.cs",
+              "RelativeDocumentMoniker": "AuthService.Application\\DTO\\FetchUserDTO.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Application\\DTO\\FetchUserDTO.cs",
+              "RelativeToolTip": "AuthService.Application\\DTO\\FetchUserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T05:27:20.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Application\\DTO\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "AuthService.Application\\DTO\\LoginDTO.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Application\\DTO\\LoginDTO.cs",
+              "RelativeToolTip": "AuthService.Application\\DTO\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T05:26:15.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VerifyOtpDTO.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Application\\DTO\\VerifyOtpDTO.cs",
+              "RelativeDocumentMoniker": "AuthService.Application\\DTO\\VerifyOtpDTO.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Application\\DTO\\VerifyOtpDTO.cs",
+              "RelativeToolTip": "AuthService.Application\\DTO\\VerifyOtpDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T05:25:32.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "AuthService\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService\\Controllers\\UserController.cs",
+              "RelativeToolTip": "AuthService\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAUwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T05:20:50.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Infrastructure\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "AuthService.Infrastructure\\Services\\UserService.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Infrastructure\\Services\\UserService.cs",
+              "RelativeToolTip": "AuthService.Infrastructure\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T05:14:31.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IJwTService.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Application\\Interface\\IJwTService.cs",
+              "RelativeDocumentMoniker": "AuthService.Application\\Interface\\IJwTService.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Application\\Interface\\IJwTService.cs",
+              "RelativeToolTip": "AuthService.Application\\Interface\\IJwTService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T05:12:53.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterUserDTO.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Application\\DTO\\RegisterUserDTO.cs",
+              "RelativeDocumentMoniker": "AuthService.Application\\DTO\\RegisterUserDTO.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Application\\DTO\\RegisterUserDTO.cs",
+              "RelativeToolTip": "AuthService.Application\\DTO\\RegisterUserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T05:08:41.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Application\\Interface\\IUserService.cs",
+              "RelativeDocumentMoniker": "AuthService.Application\\Interface\\IUserService.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Application\\Interface\\IUserService.cs",
+              "RelativeToolTip": "AuthService.Application\\Interface\\IUserService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T05:05:34.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Application\\DTO\\UserDTO.cs",
+              "RelativeDocumentMoniker": "AuthService.Application\\DTO\\UserDTO.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Application\\DTO\\UserDTO.cs",
+              "RelativeToolTip": "AuthService.Application\\DTO\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T05:04:40.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Domain\\Models\\User.cs",
+              "RelativeDocumentMoniker": "AuthService.Domain\\Models\\User.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Domain\\Models\\User.cs",
+              "RelativeToolTip": "AuthService.Domain\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T05:03:09.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Infrastructure\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "AuthService.Infrastructure\\Services\\JwtService.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Infrastructure\\Services\\JwtService.cs",
+              "RelativeToolTip": "AuthService.Infrastructure\\Services\\JwtService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T04:27:53.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Infrastructure\\Services\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "AuthService.Infrastructure\\Services\\ApiResponse.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Infrastructure\\Services\\ApiResponse.cs",
+              "RelativeToolTip": "AuthService.Infrastructure\\Services\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T04:24:20.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService\\appsettings.json",
+              "RelativeDocumentMoniker": "AuthService\\appsettings.json",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService\\appsettings.json",
+              "RelativeToolTip": "AuthService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-27T04:17:29.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MappingConfig.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Application\\Mapping\\MappingConfig.cs",
+              "RelativeDocumentMoniker": "AuthService.Application\\Mapping\\MappingConfig.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Application\\Mapping\\MappingConfig.cs",
+              "RelativeToolTip": "AuthService.Application\\Mapping\\MappingConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T04:13:55.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "AuthService.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "AuthService.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T04:12:42.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService\\Program.cs",
+              "RelativeDocumentMoniker": "AuthService\\Program.cs",
+              "ToolTip": "D:\\SharanyaNemade_DotNet\\Insurance\\Insurance2\\AuthService\\AuthService\\Program.cs",
+              "RelativeToolTip": "AuthService\\Program.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T04:03:38.445Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 628,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuthService\AuthService.Domain\bin\Debug\net8.0\AuthService.Domain.deps.json
+D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuthService\AuthService.Domain\bin\Debug\net8.0\AuthService.Domain.runtimeconfig.json
+D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuthService\AuthService.Domain\bin\Debug\net8.0\AuthService.Domain.dll
+D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuthService\AuthService.Domain\bin\Debug\net8.0\AuthService.Domain.pdb
+D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuthService\AuthService.Domain\obj\Debug\net8.0\AuthService.Domain.csproj.AssemblyReference.cache
+D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuthService\AuthService.Domain\obj\Debug\net8.0\AuthService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuthService\AuthService.Domain\obj\Debug\net8.0\AuthService.Domain.AssemblyInfoInputs.cache
+D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuthService\AuthService.Domain\obj\Debug\net8.0\AuthService.Domain.AssemblyInfo.cs
+D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuthService\AuthService.Domain\obj\Debug\net8.0\AuthService.Domain.csproj.CoreCompileInputs.cache
+D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuthService\AuthService.Domain\obj\Debug\net8.0\AuthService.Domain.sourcelink.json
+D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuthService\AuthService.Domain\obj\Debug\net8.0\AuthService.Domain.dll
+D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuthService\AuthService.Domain\obj\Debug\net8.0\refint\AuthService.Domain.dll
+D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuthService\AuthService.Domain\obj\Debug\net8.0\AuthService.Domain.pdb
+D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuthService\AuthService.Domain\obj\Debug\net8.0\AuthService.Domain.genruntimeconfig.cache
+D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuthService\AuthService.Domain\obj\Debug\net8.0\ref\AuthService.Domain.dll

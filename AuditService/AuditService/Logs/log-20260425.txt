@@ -1,0 +1,28 @@
+2026-04-25 23:36:46.039 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-04-25 23:36:48.760 +05:30 [INF] Now listening on: https://localhost:7128
+2026-04-25 23:36:48.764 +05:30 [INF] Now listening on: http://localhost:5115
+2026-04-25 23:36:49.036 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-25 23:36:49.037 +05:30 [INF] Hosting environment: Development
+2026-04-25 23:36:49.038 +05:30 [INF] Content root path: D:\Masstech\Microservice\Insurance2\AuditService\AuditService
+2026-04-25 23:36:55.379 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger - null null
+2026-04-25 23:36:56.236 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.html - null null
+2026-04-25 23:36:56.238 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger - 301 null null 910.3053ms
+2026-04-25 23:36:56.463 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.html - 200 null text/html;charset=utf-8 225.8565ms
+2026-04-25 23:36:56.470 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - null null
+2026-04-25 23:36:56.470 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.css - null null
+2026-04-25 23:36:56.473 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-25 23:36:56.473 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - null null
+2026-04-25 23:36:56.474 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.js - null null
+2026-04-25 23:36:56.491 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.js - 200 null application/javascript;charset=utf-8 16.2036ms
+2026-04-25 23:36:56.495 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-25 23:36:56.547 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 52.4464ms
+2026-04-25 23:36:56.555 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_vs/browserLink - null null
+2026-04-25 23:36:56.696 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.css - 200 152 text/css 226.0955ms
+2026-04-25 23:36:56.708 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - 200 26479 text/css 238.3735ms
+2026-04-25 23:36:56.714 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - 200 76613 text/javascript 241.2661ms
+2026-04-25 23:36:56.745 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - 200 418181 text/javascript 272.0946ms
+2026-04-25 23:36:56.842 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 287.3751ms
+2026-04-25 23:36:57.100 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - null null
+2026-04-25 23:36:57.147 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/favicon-32x32.png - null null
+2026-04-25 23:36:57.152 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/favicon-32x32.png - 200 628 image/png 5.2278ms
+2026-04-25 23:36:57.216 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 115.9034ms

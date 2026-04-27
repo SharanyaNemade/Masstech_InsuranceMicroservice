@@ -1,0 +1,49 @@
+============================== what is Linux ==================================
+Linux is a open source operating system mainly used for :
+
+1. Servers 
+2. Cloud(AWS,azure)
+3. DevOps & Docker
+4. CyberSecurrity 
+
+Everthing in linux is a file :
+hardware - file 
+process - file 
+folder - file 
+
+linux distrubution :
+
+Redhat - cybersucurity , servers 
+Ubuntu: Widely used for its ease of use and long-term support (LTS).
+Fedora: Known for featuring cutting-edge, new technologies.
+Arch Linux: A customizable, rolling-release distro for advanced users.
+Debian: Focused on high stability, forming the base for many others.
+Linux Mint: Provides a user-friendly experience, often preferred by those switching from Windows.
+Zorin OS: Designed to be similar to Windows, focusing on newcomers.
+
+================================ Kernel in linux===============
+
+the kernal is the heart of linux operating system 
+it acts as a bridge between software and hardware 
+
+user never directly talk  to hardware 
+
+application talk to kernal
+kernal talk to hardware
+
+========= Kernal do Process Managment 
+create processes
+schedules CPU time
+handle multitasking 
+
+kernal decided which process runs now , next , how long 
+
+========= Kernal do Memory Managment 
+allocats ram to program 
+frees memory when programs exit 
+
+
+========= Kernal do Drivers management 
+control hardware devices 
+printer,keyboard , mouse , disk 
+

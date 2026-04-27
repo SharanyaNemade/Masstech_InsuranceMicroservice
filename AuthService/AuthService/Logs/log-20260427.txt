@@ -1,0 +1,370 @@
+2026-04-27 11:22:52.473 +05:30 [INF] Executed DbCommand (132ms) [Parameters=[], CommandType='"Text"', CommandTimeout='60']
+CREATE DATABASE [AuthDB];
+2026-04-27 11:22:52.550 +05:30 [INF] Executed DbCommand (43ms) [Parameters=[], CommandType='"Text"', CommandTimeout='60']
+IF SERVERPROPERTY('EngineEdition') <> 5
+BEGIN
+    ALTER DATABASE [AuthDB] SET READ_COMMITTED_SNAPSHOT ON;
+END;
+2026-04-27 11:22:52.567 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-04-27 11:22:52.623 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [__EFMigrationsHistory] (
+    [MigrationId] nvarchar(150) NOT NULL,
+    [ProductVersion] nvarchar(32) NOT NULL,
+    CONSTRAINT [PK___EFMigrationsHistory] PRIMARY KEY ([MigrationId])
+);
+2026-04-27 11:22:52.625 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-04-27 11:22:52.638 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-04-27 11:22:52.649 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-04-27 11:22:52.664 +05:30 [INF] Applying migration '20260427055237_AuthFirst'.
+2026-04-27 11:22:52.686 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [User] (
+    [UserId] int NOT NULL IDENTITY,
+    [FullName] nvarchar(30) NOT NULL,
+    [PhoneNumber] nvarchar(15) NOT NULL,
+    [Email] nvarchar(30) NOT NULL,
+    [PasswordHash] nvarchar(150) NOT NULL,
+    [IsActive] bit NOT NULL,
+    [IsTwoFactorEnabled] bit NOT NULL,
+    [TwoFactorSecret] nvarchar(max) NULL,
+    [ModifiedBy] nvarchar(max) NULL,
+    [ModifiedAt] datetime2 NULL,
+    [CreatedBy] nvarchar(max) NULL,
+    [CreatedAt] datetime2 NULL,
+    [DeletedBy] nvarchar(max) NULL,
+    [DeletedAt] datetime2 NULL,
+    CONSTRAINT [PK_User] PRIMARY KEY ([UserId])
+);
+2026-04-27 11:22:52.689 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20260427055237_AuthFirst', N'8.0.0');
+2026-04-27 11:25:40.649 +05:30 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-04-27 11:25:40.694 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-04-27 11:25:40.696 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-04-27 11:25:40.696 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-04-27 11:25:40.715 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-04-27 11:25:40.727 +05:30 [INF] Applying migration '20260427055534_AuthSecond'.
+2026-04-27 11:25:40.748 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20260427055534_AuthSecond', N'8.0.0');
+2026-04-27 11:26:32.284 +05:30 [INF] User profile is available. Using 'C:\Users\thakk\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-27 11:26:32.603 +05:30 [INF] Now listening on: https://localhost:7296
+2026-04-27 11:26:32.604 +05:30 [INF] Now listening on: http://localhost:5101
+2026-04-27 11:26:32.698 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-27 11:26:32.699 +05:30 [INF] Hosting environment: Development
+2026-04-27 11:26:32.700 +05:30 [INF] Content root path: D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuthService\AuthService
+2026-04-27 11:26:33.872 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger - null null
+2026-04-27 11:26:34.055 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger - 301 null null 200.0255ms
+2026-04-27 11:26:34.060 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/index.html - null null
+2026-04-27 11:26:34.156 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/index.html - 200 null text/html;charset=utf-8 95.2864ms
+2026-04-27 11:26:34.164 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/swagger-ui-bundle.js - null null
+2026-04-27 11:26:34.167 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-27 11:26:34.162 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/swagger-ui.css - null null
+2026-04-27 11:26:34.164 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/index.css - null null
+2026-04-27 11:26:34.164 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-27 11:26:34.164 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/index.js - null null
+2026-04-27 11:26:34.207 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/_vs/browserLink - null null
+2026-04-27 11:26:34.223 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/index.js - 200 null application/javascript;charset=utf-8 58.7929ms
+2026-04-27 11:26:34.227 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/index.css - 200 152 text/css 62.7411ms
+2026-04-27 11:26:34.237 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/swagger-ui.css - 200 26479 text/css 74.6434ms
+2026-04-27 11:26:34.270 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/swagger-ui-bundle.js - 200 418181 text/javascript 105.7474ms
+2026-04-27 11:26:34.248 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/_framework/aspnetcore-browser-refresh.js - 200 14927 application/javascript; charset=utf-8 83.7002ms
+2026-04-27 11:26:34.249 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/swagger-ui-standalone-preset.js - 200 76613 text/javascript 80.6432ms
+2026-04-27 11:26:34.517 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/_vs/browserLink - 200 null text/javascript; charset=UTF-8 310.8915ms
+2026-04-27 11:26:34.576 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/v1/swagger.json - null null
+2026-04-27 11:26:34.597 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 21.084ms
+2026-04-27 11:26:34.597 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/favicon-32x32.png - null null
+2026-04-27 11:26:34.612 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/favicon-32x32.png - 200 628 image/png 14.6863ms
+2026-04-27 11:37:49.374 +05:30 [INF] User profile is available. Using 'C:\Users\thakk\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-27 11:37:50.078 +05:30 [INF] Now listening on: https://localhost:7296
+2026-04-27 11:37:50.081 +05:30 [INF] Now listening on: http://localhost:5101
+2026-04-27 11:37:50.390 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-27 11:37:50.394 +05:30 [INF] Hosting environment: Development
+2026-04-27 11:37:50.396 +05:30 [INF] Content root path: D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuthService\AuthService
+2026-04-27 11:37:51.284 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/index.html - null null
+2026-04-27 11:37:51.731 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/index.html - 304 null null 479.0058ms
+2026-04-27 11:37:51.762 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/swagger-ui.css - null null
+2026-04-27 11:37:51.764 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-27 11:37:51.762 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/swagger-ui-bundle.js - null null
+2026-04-27 11:37:51.762 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-27 11:37:51.764 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/index.js - null null
+2026-04-27 11:37:51.763 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/index.css - null null
+2026-04-27 11:37:51.850 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/swagger-ui-standalone-preset.js - 304 null null 86.1535ms
+2026-04-27 11:37:51.851 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/swagger-ui-bundle.js - 304 null null 89.3635ms
+2026-04-27 11:37:51.842 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/index.js - 304 null null 78.2149ms
+2026-04-27 11:37:51.850 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/swagger-ui.css - 304 null null 88.0884ms
+2026-04-27 11:37:51.854 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/index.css - 304 null null 91.709ms
+2026-04-27 11:37:51.778 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/_vs/browserLink - null null
+2026-04-27 11:37:51.862 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/_framework/aspnetcore-browser-refresh.js - 200 14927 application/javascript; charset=utf-8 100.4104ms
+2026-04-27 11:37:52.059 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/_vs/browserLink - 200 null text/javascript; charset=UTF-8 281.7236ms
+2026-04-27 11:37:52.354 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/v1/swagger.json - null null
+2026-04-27 11:37:52.394 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 40.8829ms
+2026-04-27 11:38:27.182 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7296/api/User/Login?email=sam123%40gmail.com&password=sam123 - null 0
+2026-04-27 11:38:29.499 +05:30 [INF] Executing endpoint 'AuthService.Controllers.UserController.Login (AuthService)'
+2026-04-27 11:38:29.530 +05:30 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String, System.String) on controller AuthService.Controllers.UserController (AuthService).
+2026-04-27 11:38:33.492 +05:30 [INF] Executed DbCommand (140ms) [Parameters=[@__email_0='?' (Size = 30)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[UserId], [u].[CreatedAt], [u].[CreatedBy], [u].[DeletedAt], [u].[DeletedBy], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsTwoFactorEnabled], [u].[ModifiedAt], [u].[ModifiedBy], [u].[PasswordHash], [u].[PhoneNumber], [u].[TwoFactorSecret]
+FROM [User] AS [u]
+WHERE [u].[Email] = @__email_0
+2026-04-27 11:38:33.531 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type 'System.String'.
+2026-04-27 11:38:33.538 +05:30 [INF] Executed action AuthService.Controllers.UserController.Login (AuthService) in 4000.5092ms
+2026-04-27 11:38:33.541 +05:30 [INF] Executed endpoint 'AuthService.Controllers.UserController.Login (AuthService)'
+2026-04-27 11:38:33.556 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7296/api/User/Login?email=sam123%40gmail.com&password=sam123 - 401 null text/plain; charset=utf-8 6373.7105ms
+2026-04-27 11:39:31.145 +05:30 [INF] User profile is available. Using 'C:\Users\thakk\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-27 11:39:31.586 +05:30 [INF] Now listening on: https://localhost:7296
+2026-04-27 11:39:31.588 +05:30 [INF] Now listening on: http://localhost:5101
+2026-04-27 11:39:32.087 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-27 11:39:32.089 +05:30 [INF] Hosting environment: Development
+2026-04-27 11:39:32.091 +05:30 [INF] Content root path: D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuthService\AuthService
+2026-04-27 11:39:33.297 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/index.html - null null
+2026-04-27 11:39:33.599 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/index.html - 304 null null 337.2651ms
+2026-04-27 11:39:33.616 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-27 11:39:33.616 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/index.css - null null
+2026-04-27 11:39:33.616 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-27 11:39:33.616 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/swagger-ui-bundle.js - null null
+2026-04-27 11:39:33.618 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/_vs/browserLink - null null
+2026-04-27 11:39:33.618 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/index.js - null null
+2026-04-27 11:39:33.617 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/swagger-ui.css - null null
+2026-04-27 11:39:33.665 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/_framework/aspnetcore-browser-refresh.js - 200 14927 application/javascript; charset=utf-8 48.426ms
+2026-04-27 11:39:33.676 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/index.css - 304 null null 60.5279ms
+2026-04-27 11:39:33.676 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/swagger-ui-standalone-preset.js - 304 null null 60.2188ms
+2026-04-27 11:39:33.677 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/swagger-ui-bundle.js - 304 null null 60.6863ms
+2026-04-27 11:39:33.669 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/index.js - 304 null null 51.0986ms
+2026-04-27 11:39:33.676 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/swagger-ui.css - 304 null null 60.9482ms
+2026-04-27 11:39:33.771 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/_vs/browserLink - 200 null text/javascript; charset=UTF-8 152.6303ms
+2026-04-27 11:39:33.851 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/v1/swagger.json - null null
+2026-04-27 11:39:33.883 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 32.194ms
+2026-04-27 11:41:47.123 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7296/api/User/AddUser - application/json 336
+2026-04-27 11:41:47.215 +05:30 [INF] Executing endpoint 'AuthService.Controllers.UserController.AddUser (AuthService)'
+2026-04-27 11:41:47.257 +05:30 [INF] Route matched with {action = "AddUser", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddUser(AuthService.Application.DTO.RegisterUserDTO) on controller AuthService.Controllers.UserController (AuthService).
+2026-04-27 11:41:49.041 +05:30 [INF] Executed DbCommand (46ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (Size = 4000), @p4='?' (Size = 30), @p5='?' (Size = 30), @p6='?' (DbType = Boolean), @p7='?' (DbType = Boolean), @p8='?' (DbType = DateTime2), @p9='?' (Size = 4000), @p10='?' (Size = 150), @p11='?' (Size = 15), @p12='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [User] ([CreatedAt], [CreatedBy], [DeletedAt], [DeletedBy], [Email], [FullName], [IsActive], [IsTwoFactorEnabled], [ModifiedAt], [ModifiedBy], [PasswordHash], [PhoneNumber], [TwoFactorSecret])
+OUTPUT INSERTED.[UserId]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12);
+2026-04-27 11:41:49.090 +05:30 [INF] Executing OkObjectResult, writing value of type 'AuthService.Infrastructure.Services.ApiResponse`1[[AuthService.Application.DTO.RegisterUserDTO, AuthService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-27 11:41:49.103 +05:30 [INF] Executed action AuthService.Controllers.UserController.AddUser (AuthService) in 1841.3379ms
+2026-04-27 11:41:49.105 +05:30 [INF] Executed endpoint 'AuthService.Controllers.UserController.AddUser (AuthService)'
+2026-04-27 11:41:49.116 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7296/api/User/AddUser - 200 null application/json; charset=utf-8 1992.9553ms
+2026-04-27 11:44:00.355 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/api/User/FetchAll?page=1&pageSize=10 - null null
+2026-04-27 11:44:00.368 +05:30 [INF] Executing endpoint 'AuthService.Controllers.UserController.FetchAll (AuthService)'
+2026-04-27 11:44:00.373 +05:30 [INF] Route matched with {action = "FetchAll", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult FetchAll(Int32, Int32) on controller AuthService.Controllers.UserController (AuthService).
+2026-04-27 11:44:00.698 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[UserId], [u].[CreatedAt], [u].[CreatedBy], [u].[DeletedAt], [u].[DeletedBy], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsTwoFactorEnabled], [u].[ModifiedAt], [u].[ModifiedBy], [u].[PasswordHash], [u].[PhoneNumber], [u].[TwoFactorSecret]
+FROM [User] AS [u]
+ORDER BY [u].[UserId]
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+2026-04-27 11:44:00.723 +05:30 [INF] Executing OkObjectResult, writing value of type 'AuthService.Infrastructure.Services.ApiResponse`1[[System.Collections.Generic.List`1[[AuthService.Application.DTO.UserDTO, AuthService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-27 11:44:00.730 +05:30 [INF] Executed action AuthService.Controllers.UserController.FetchAll (AuthService) in 355.6671ms
+2026-04-27 11:44:00.732 +05:30 [INF] Executed endpoint 'AuthService.Controllers.UserController.FetchAll (AuthService)'
+2026-04-27 11:44:00.734 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/api/User/FetchAll?page=1&pageSize=10 - 200 null application/json; charset=utf-8 379.8892ms
+2026-04-27 11:44:11.830 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/api/User/FetchById/1 - null null
+2026-04-27 11:44:11.836 +05:30 [INF] Executing endpoint 'AuthService.Controllers.UserController.FetchById (AuthService)'
+2026-04-27 11:44:11.839 +05:30 [INF] Route matched with {action = "FetchById", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult FetchById(Int32) on controller AuthService.Controllers.UserController (AuthService).
+2026-04-27 11:44:11.890 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[UserId], [u].[CreatedAt], [u].[CreatedBy], [u].[DeletedAt], [u].[DeletedBy], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsTwoFactorEnabled], [u].[ModifiedAt], [u].[ModifiedBy], [u].[PasswordHash], [u].[PhoneNumber], [u].[TwoFactorSecret]
+FROM [User] AS [u]
+WHERE [u].[UserId] = @__id_0
+2026-04-27 11:44:11.894 +05:30 [INF] Executing OkObjectResult, writing value of type 'AuthService.Application.DTO.UserDTO'.
+2026-04-27 11:44:11.896 +05:30 [INF] Executed action AuthService.Controllers.UserController.FetchById (AuthService) in 55.811ms
+2026-04-27 11:44:11.897 +05:30 [INF] Executed endpoint 'AuthService.Controllers.UserController.FetchById (AuthService)'
+2026-04-27 11:44:11.898 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/api/User/FetchById/1 - 200 null application/json; charset=utf-8 68.0289ms
+2026-04-27 11:44:23.067 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/api/User/FetchByName?name=Sam - null null
+2026-04-27 11:44:23.070 +05:30 [INF] Executing endpoint 'AuthService.Controllers.UserController.FetchByName (AuthService)'
+2026-04-27 11:44:23.073 +05:30 [INF] Route matched with {action = "FetchByName", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult FetchByName(System.String) on controller AuthService.Controllers.UserController (AuthService).
+2026-04-27 11:44:23.091 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__name_0_rewritten='?' (Size = 30)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[UserId], [u].[CreatedAt], [u].[CreatedBy], [u].[DeletedAt], [u].[DeletedBy], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsTwoFactorEnabled], [u].[ModifiedAt], [u].[ModifiedBy], [u].[PasswordHash], [u].[PhoneNumber], [u].[TwoFactorSecret]
+FROM [User] AS [u]
+WHERE [u].[FullName] LIKE @__name_0_rewritten ESCAPE N'\'
+2026-04-27 11:44:23.094 +05:30 [INF] Executing OkObjectResult, writing value of type 'AuthService.Infrastructure.Services.ApiResponse`1[[System.Collections.Generic.List`1[[AuthService.Application.DTO.UserDTO, AuthService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-27 11:44:23.096 +05:30 [INF] Executed action AuthService.Controllers.UserController.FetchByName (AuthService) in 21.1144ms
+2026-04-27 11:44:23.097 +05:30 [INF] Executed endpoint 'AuthService.Controllers.UserController.FetchByName (AuthService)'
+2026-04-27 11:44:23.098 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/api/User/FetchByName?name=Sam - 200 null application/json; charset=utf-8 31.1085ms
+2026-04-27 11:44:40.550 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7296/api/User/Login?email=sam%40gmail.com%20&password=sam123 - null 0
+2026-04-27 11:44:40.554 +05:30 [INF] Executing endpoint 'AuthService.Controllers.UserController.Login (AuthService)'
+2026-04-27 11:44:40.556 +05:30 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String, System.String) on controller AuthService.Controllers.UserController (AuthService).
+2026-04-27 11:44:40.581 +05:30 [INF] Executed DbCommand (17ms) [Parameters=[@__email_0='?' (Size = 30)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[UserId], [u].[CreatedAt], [u].[CreatedBy], [u].[DeletedAt], [u].[DeletedBy], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsTwoFactorEnabled], [u].[ModifiedAt], [u].[ModifiedBy], [u].[PasswordHash], [u].[PhoneNumber], [u].[TwoFactorSecret]
+FROM [User] AS [u]
+WHERE [u].[Email] = @__email_0
+2026-04-27 11:44:41.433 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@__email_0='?' (Size = 30)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[UserId], [u].[CreatedAt], [u].[CreatedBy], [u].[DeletedAt], [u].[DeletedBy], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsTwoFactorEnabled], [u].[ModifiedAt], [u].[ModifiedBy], [u].[PasswordHash], [u].[PhoneNumber], [u].[TwoFactorSecret]
+FROM [User] AS [u]
+WHERE [u].[Email] = @__email_0
+2026-04-27 11:44:41.444 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [User] SET [TwoFactorSecret] = @p0
+OUTPUT 1
+WHERE [UserId] = @p1;
+2026-04-27 11:44:41.757 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-27 11:44:41.767 +05:30 [INF] Executed action AuthService.Controllers.UserController.Login (AuthService) in 1209.6168ms
+2026-04-27 11:44:41.770 +05:30 [INF] Executed endpoint 'AuthService.Controllers.UserController.Login (AuthService)'
+2026-04-27 11:44:41.771 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7296/api/User/Login?email=sam%40gmail.com%20&password=sam123 - 200 null application/json; charset=utf-8 1221.6518ms
+2026-04-27 11:47:29.508 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7296/api/User/VerifyOtp?email=sam123%40gmail.com&otp=488311 - null 0
+2026-04-27 11:47:29.519 +05:30 [INF] Executing endpoint 'AuthService.Controllers.UserController.VerifyOTP (AuthService)'
+2026-04-27 11:47:29.522 +05:30 [INF] Route matched with {action = "VerifyOTP", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult VerifyOTP(System.String, System.String) on controller AuthService.Controllers.UserController (AuthService).
+2026-04-27 11:47:29.530 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@__email_0='?' (Size = 30)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[UserId], [u].[CreatedAt], [u].[CreatedBy], [u].[DeletedAt], [u].[DeletedBy], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsTwoFactorEnabled], [u].[ModifiedAt], [u].[ModifiedBy], [u].[PasswordHash], [u].[PhoneNumber], [u].[TwoFactorSecret]
+FROM [User] AS [u]
+WHERE [u].[Email] = @__email_0
+2026-04-27 11:47:29.534 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type 'System.String'.
+2026-04-27 11:47:29.535 +05:30 [INF] Executed action AuthService.Controllers.UserController.VerifyOTP (AuthService) in 11.0458ms
+2026-04-27 11:47:29.536 +05:30 [INF] Executed endpoint 'AuthService.Controllers.UserController.VerifyOTP (AuthService)'
+2026-04-27 11:47:29.537 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7296/api/User/VerifyOtp?email=sam123%40gmail.com&otp=488311 - 401 null text/plain; charset=utf-8 29.7408ms
+2026-04-27 11:47:38.073 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7296/api/User/VerifyOtp?email=sam123%40gmail.com&otp=938864 - null 0
+2026-04-27 11:47:38.077 +05:30 [INF] Executing endpoint 'AuthService.Controllers.UserController.VerifyOTP (AuthService)'
+2026-04-27 11:47:38.079 +05:30 [INF] Route matched with {action = "VerifyOTP", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult VerifyOTP(System.String, System.String) on controller AuthService.Controllers.UserController (AuthService).
+2026-04-27 11:47:38.085 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[@__email_0='?' (Size = 30)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[UserId], [u].[CreatedAt], [u].[CreatedBy], [u].[DeletedAt], [u].[DeletedBy], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsTwoFactorEnabled], [u].[ModifiedAt], [u].[ModifiedBy], [u].[PasswordHash], [u].[PhoneNumber], [u].[TwoFactorSecret]
+FROM [User] AS [u]
+WHERE [u].[Email] = @__email_0
+2026-04-27 11:47:38.087 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type 'System.String'.
+2026-04-27 11:47:38.088 +05:30 [INF] Executed action AuthService.Controllers.UserController.VerifyOTP (AuthService) in 6.9978ms
+2026-04-27 11:47:38.091 +05:30 [INF] Executed endpoint 'AuthService.Controllers.UserController.VerifyOTP (AuthService)'
+2026-04-27 11:47:38.092 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7296/api/User/VerifyOtp?email=sam123%40gmail.com&otp=938864 - 401 null text/plain; charset=utf-8 18.898ms
+2026-04-27 11:50:03.829 +05:30 [INF] User profile is available. Using 'C:\Users\thakk\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-27 11:50:04.153 +05:30 [INF] Now listening on: https://localhost:7296
+2026-04-27 11:50:04.155 +05:30 [INF] Now listening on: http://localhost:5101
+2026-04-27 11:50:04.384 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-27 11:50:04.386 +05:30 [INF] Hosting environment: Development
+2026-04-27 11:50:04.387 +05:30 [INF] Content root path: D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuthService\AuthService
+2026-04-27 11:50:04.622 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/index.html - null null
+2026-04-27 11:50:04.827 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/index.html - 304 null null 217.6735ms
+2026-04-27 11:50:04.846 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-27 11:50:04.847 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-27 11:50:04.846 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/swagger-ui-bundle.js - null null
+2026-04-27 11:50:04.846 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/index.css - null null
+2026-04-27 11:50:04.846 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/index.js - null null
+2026-04-27 11:50:04.846 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/swagger-ui.css - null null
+2026-04-27 11:50:04.885 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/index.js - 304 null null 39.4528ms
+2026-04-27 11:50:04.858 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/_vs/browserLink - null null
+2026-04-27 11:50:04.887 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/_framework/aspnetcore-browser-refresh.js - 200 14927 application/javascript; charset=utf-8 41.4429ms
+2026-04-27 11:50:04.894 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/index.css - 304 null null 50.5873ms
+2026-04-27 11:50:04.894 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/swagger-ui-standalone-preset.js - 304 null null 47.4943ms
+2026-04-27 11:50:04.894 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/swagger-ui-bundle.js - 304 null null 49.1398ms
+2026-04-27 11:50:04.894 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/swagger-ui.css - 304 null null 50.6155ms
+2026-04-27 11:50:04.953 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/_vs/browserLink - 200 null text/javascript; charset=UTF-8 94.9097ms
+2026-04-27 11:50:05.012 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/v1/swagger.json - null null
+2026-04-27 11:50:05.036 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 25.0764ms
+2026-04-27 11:50:34.296 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/api/User/FetchAll?page=1&pageSize=10 - null null
+2026-04-27 11:50:34.372 +05:30 [INF] Executing endpoint 'AuthService.Controllers.UserController.FetchAll (AuthService)'
+2026-04-27 11:50:34.433 +05:30 [INF] Route matched with {action = "FetchAll", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult FetchAll(Int32, Int32) on controller AuthService.Controllers.UserController (AuthService).
+2026-04-27 11:50:36.074 +05:30 [INF] Executed DbCommand (50ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[UserId], [u].[CreatedAt], [u].[CreatedBy], [u].[DeletedAt], [u].[DeletedBy], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsTwoFactorEnabled], [u].[ModifiedAt], [u].[ModifiedBy], [u].[PasswordHash], [u].[PhoneNumber], [u].[TwoFactorSecret]
+FROM [User] AS [u]
+ORDER BY [u].[UserId]
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+2026-04-27 11:50:36.190 +05:30 [INF] Executing OkObjectResult, writing value of type 'AuthService.Infrastructure.Services.ApiResponse`1[[System.Collections.Generic.List`1[[AuthService.Application.DTO.UserDTO, AuthService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-27 11:50:36.212 +05:30 [INF] Executed action AuthService.Controllers.UserController.FetchAll (AuthService) in 1771.8251ms
+2026-04-27 11:50:36.215 +05:30 [INF] Executed endpoint 'AuthService.Controllers.UserController.FetchAll (AuthService)'
+2026-04-27 11:50:36.224 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/api/User/FetchAll?page=1&pageSize=10 - 200 null application/json; charset=utf-8 1928.5624ms
+2026-04-27 11:50:51.884 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7296/api/User/Login?email=sam%40gmail.com&password=sam123 - null 0
+2026-04-27 11:50:51.892 +05:30 [INF] Executing endpoint 'AuthService.Controllers.UserController.Login (AuthService)'
+2026-04-27 11:50:51.896 +05:30 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String, System.String) on controller AuthService.Controllers.UserController (AuthService).
+2026-04-27 11:50:51.959 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@__email_0='?' (Size = 30)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[UserId], [u].[CreatedAt], [u].[CreatedBy], [u].[DeletedAt], [u].[DeletedBy], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsTwoFactorEnabled], [u].[ModifiedAt], [u].[ModifiedBy], [u].[PasswordHash], [u].[PhoneNumber], [u].[TwoFactorSecret]
+FROM [User] AS [u]
+WHERE [u].[Email] = @__email_0
+2026-04-27 11:50:52.384 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@__email_0='?' (Size = 30)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[UserId], [u].[CreatedAt], [u].[CreatedBy], [u].[DeletedAt], [u].[DeletedBy], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsTwoFactorEnabled], [u].[ModifiedAt], [u].[ModifiedBy], [u].[PasswordHash], [u].[PhoneNumber], [u].[TwoFactorSecret]
+FROM [User] AS [u]
+WHERE [u].[Email] = @__email_0
+2026-04-27 11:50:52.474 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [User] SET [TwoFactorSecret] = @p0
+OUTPUT 1
+WHERE [UserId] = @p1;
+2026-04-27 11:50:52.572 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-27 11:50:52.583 +05:30 [INF] Executed action AuthService.Controllers.UserController.Login (AuthService) in 685.1293ms
+2026-04-27 11:50:52.585 +05:30 [INF] Executed endpoint 'AuthService.Controllers.UserController.Login (AuthService)'
+2026-04-27 11:50:52.586 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7296/api/User/Login?email=sam%40gmail.com&password=sam123 - 200 null application/json; charset=utf-8 701.7183ms
+2026-04-27 11:51:46.990 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7296/api/User/VerifyOtp?email=sam%40gmail.com&otp=061127 - null 0
+2026-04-27 11:51:46.996 +05:30 [INF] Executing endpoint 'AuthService.Controllers.UserController.VerifyOTP (AuthService)'
+2026-04-27 11:51:46.998 +05:30 [INF] Route matched with {action = "VerifyOTP", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult VerifyOTP(System.String, System.String) on controller AuthService.Controllers.UserController (AuthService).
+2026-04-27 11:51:47.070 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@__email_0='?' (Size = 30)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[UserId], [u].[CreatedAt], [u].[CreatedBy], [u].[DeletedAt], [u].[DeletedBy], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsTwoFactorEnabled], [u].[ModifiedAt], [u].[ModifiedBy], [u].[PasswordHash], [u].[PhoneNumber], [u].[TwoFactorSecret]
+FROM [User] AS [u]
+WHERE [u].[Email] = @__email_0
+2026-04-27 11:51:47.083 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (DbType = Boolean)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [User] SET [IsTwoFactorEnabled] = @p0
+OUTPUT 1
+WHERE [UserId] = @p1;
+2026-04-27 11:51:47.164 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-27 11:51:47.168 +05:30 [INF] Executed action AuthService.Controllers.UserController.VerifyOTP (AuthService) in 168.2873ms
+2026-04-27 11:51:47.170 +05:30 [INF] Executed endpoint 'AuthService.Controllers.UserController.VerifyOTP (AuthService)'
+2026-04-27 11:51:47.172 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7296/api/User/VerifyOtp?email=sam%40gmail.com&otp=061127 - 200 null application/json; charset=utf-8 183.4387ms
+2026-04-27 11:52:44.190 +05:30 [INF] User profile is available. Using 'C:\Users\thakk\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-27 11:52:44.480 +05:30 [INF] Now listening on: https://localhost:7296
+2026-04-27 11:52:44.482 +05:30 [INF] Now listening on: http://localhost:5101
+2026-04-27 11:52:44.725 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-27 11:52:44.726 +05:30 [INF] Hosting environment: Development
+2026-04-27 11:52:44.727 +05:30 [INF] Content root path: D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuthService\AuthService
+2026-04-27 11:52:45.260 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/index.html - null null
+2026-04-27 11:52:45.461 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/index.html - 304 null null 212.6693ms
+2026-04-27 11:52:45.474 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/swagger-ui.css - null null
+2026-04-27 11:52:45.475 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-27 11:52:45.475 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/swagger-ui-bundle.js - null null
+2026-04-27 11:52:45.474 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/index.css - null null
+2026-04-27 11:52:45.474 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-27 11:52:45.482 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/index.js - null null
+2026-04-27 11:52:45.532 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/_vs/browserLink - null null
+2026-04-27 11:52:45.550 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/index.js - 304 null null 68.0372ms
+2026-04-27 11:52:45.555 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/swagger-ui.css - 304 null null 81.3403ms
+2026-04-27 11:52:45.555 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/swagger-ui-standalone-preset.js - 304 null null 80.4001ms
+2026-04-27 11:52:45.558 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/swagger-ui-bundle.js - 304 null null 82.444ms
+2026-04-27 11:52:45.555 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/index.css - 304 null null 81.2914ms
+2026-04-27 11:52:45.559 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/_framework/aspnetcore-browser-refresh.js - 200 14927 application/javascript; charset=utf-8 84.825ms
+2026-04-27 11:52:45.622 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/_vs/browserLink - 200 null text/javascript; charset=UTF-8 90.0813ms
+2026-04-27 11:52:45.687 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/swagger/v1/swagger.json - null null
+2026-04-27 11:52:45.750 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 64.4156ms
+2026-04-27 11:52:53.101 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7296/api/User/FetchAll?page=1&pageSize=10 - null null
+2026-04-27 11:52:53.190 +05:30 [INF] Executing endpoint 'AuthService.Controllers.UserController.FetchAll (AuthService)'
+2026-04-27 11:52:53.219 +05:30 [INF] Route matched with {action = "FetchAll", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult FetchAll(Int32, Int32) on controller AuthService.Controllers.UserController (AuthService).
+2026-04-27 11:52:54.731 +05:30 [INF] Executed DbCommand (64ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[UserId], [u].[CreatedAt], [u].[CreatedBy], [u].[DeletedAt], [u].[DeletedBy], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsTwoFactorEnabled], [u].[ModifiedAt], [u].[ModifiedBy], [u].[PasswordHash], [u].[PhoneNumber], [u].[TwoFactorSecret]
+FROM [User] AS [u]
+ORDER BY [u].[UserId]
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+2026-04-27 11:52:54.865 +05:30 [INF] Executing OkObjectResult, writing value of type 'AuthService.Infrastructure.Services.ApiResponse`1[[System.Collections.Generic.List`1[[AuthService.Application.DTO.UserDTO, AuthService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-27 11:52:54.891 +05:30 [INF] Executed action AuthService.Controllers.UserController.FetchAll (AuthService) in 1666.1013ms
+2026-04-27 11:52:54.894 +05:30 [INF] Executed endpoint 'AuthService.Controllers.UserController.FetchAll (AuthService)'
+2026-04-27 11:52:54.907 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7296/api/User/FetchAll?page=1&pageSize=10 - 200 null application/json; charset=utf-8 1805.791ms
+2026-04-27 11:53:13.253 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7296/api/User/Login?email=sam%40gmail.com&password=sam123 - null 0
+2026-04-27 11:53:13.272 +05:30 [INF] Executing endpoint 'AuthService.Controllers.UserController.Login (AuthService)'
+2026-04-27 11:53:13.276 +05:30 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String, System.String) on controller AuthService.Controllers.UserController (AuthService).
+2026-04-27 11:53:13.343 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@__email_0='?' (Size = 30)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[UserId], [u].[CreatedAt], [u].[CreatedBy], [u].[DeletedAt], [u].[DeletedBy], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsTwoFactorEnabled], [u].[ModifiedAt], [u].[ModifiedBy], [u].[PasswordHash], [u].[PhoneNumber], [u].[TwoFactorSecret]
+FROM [User] AS [u]
+WHERE [u].[Email] = @__email_0
+2026-04-27 11:53:13.733 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-27 11:53:13.740 +05:30 [INF] Executed action AuthService.Controllers.UserController.Login (AuthService) in 462.236ms
+2026-04-27 11:53:13.743 +05:30 [INF] Executed endpoint 'AuthService.Controllers.UserController.Login (AuthService)'
+2026-04-27 11:53:13.744 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7296/api/User/Login?email=sam%40gmail.com&password=sam123 - 200 null application/json; charset=utf-8 490.8975ms
+2026-04-27 11:53:28.303 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7296/api/User/VerifyOtp?email=sam%40gmail.com&otp=690692 - null 0
+2026-04-27 11:53:28.311 +05:30 [INF] Executing endpoint 'AuthService.Controllers.UserController.VerifyOTP (AuthService)'
+2026-04-27 11:53:28.313 +05:30 [INF] Route matched with {action = "VerifyOTP", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult VerifyOTP(System.String, System.String) on controller AuthService.Controllers.UserController (AuthService).
+2026-04-27 11:53:28.403 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[@__email_0='?' (Size = 30)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[UserId], [u].[CreatedAt], [u].[CreatedBy], [u].[DeletedAt], [u].[DeletedBy], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsTwoFactorEnabled], [u].[ModifiedAt], [u].[ModifiedBy], [u].[PasswordHash], [u].[PhoneNumber], [u].[TwoFactorSecret]
+FROM [User] AS [u]
+WHERE [u].[Email] = @__email_0
+2026-04-27 11:53:28.464 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-27 11:53:28.468 +05:30 [INF] Executed action AuthService.Controllers.UserController.VerifyOTP (AuthService) in 152.7312ms
+2026-04-27 11:53:28.470 +05:30 [INF] Executed endpoint 'AuthService.Controllers.UserController.VerifyOTP (AuthService)'
+2026-04-27 11:53:28.472 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7296/api/User/VerifyOtp?email=sam%40gmail.com&otp=690692 - 200 null application/json; charset=utf-8 168.4655ms

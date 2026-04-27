@@ -1,0 +1,103 @@
+2026-04-27 08:52:09.011 +05:30 [INF] Executed DbCommand (125ms) [Parameters=[], CommandType='"Text"', CommandTimeout='60']
+CREATE DATABASE [AuditMicroDB];
+2026-04-27 08:52:09.147 +05:30 [INF] Executed DbCommand (72ms) [Parameters=[], CommandType='"Text"', CommandTimeout='60']
+IF SERVERPROPERTY('EngineEdition') <> 5
+BEGIN
+    ALTER DATABASE [AuditMicroDB] SET READ_COMMITTED_SNAPSHOT ON;
+END;
+2026-04-27 08:52:09.167 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-04-27 08:52:09.234 +05:30 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [__EFMigrationsHistory] (
+    [MigrationId] nvarchar(150) NOT NULL,
+    [ProductVersion] nvarchar(32) NOT NULL,
+    CONSTRAINT [PK___EFMigrationsHistory] PRIMARY KEY ([MigrationId])
+);
+2026-04-27 08:52:09.236 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-04-27 08:52:09.257 +05:30 [INF] Executed DbCommand (17ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-04-27 08:52:09.271 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-04-27 08:52:09.288 +05:30 [INF] Applying migration '20260426055524_AuditService'.
+2026-04-27 08:52:09.316 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [AuditLogs] (
+    [LogId] int NOT NULL IDENTITY,
+    [ServiceName] nvarchar(100) NOT NULL,
+    [Action] nvarchar(100) NOT NULL,
+    [UserId] nvarchar(50) NULL,
+    [Timestamp] datetime2 NOT NULL,
+    [Details] nvarchar(max) NULL,
+    CONSTRAINT [PK_AuditLogs] PRIMARY KEY ([LogId])
+);
+2026-04-27 08:52:09.318 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [ErrorLogs] (
+    [ErrorId] int NOT NULL IDENTITY,
+    [ServiceName] nvarchar(100) NOT NULL,
+    [ErrorMessage] nvarchar(max) NOT NULL,
+    [StackTrace] nvarchar(max) NULL,
+    [CreatedAt] datetime2 NOT NULL,
+    CONSTRAINT [PK_ErrorLogs] PRIMARY KEY ([ErrorId])
+);
+2026-04-27 08:52:09.322 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20260426055524_AuditService', N'8.0.0');
+2026-04-27 08:52:09.328 +05:30 [INF] Applying migration '20260426071850_AuditService2'.
+2026-04-27 08:52:09.339 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [ErrorLogs] ADD [CreatedBy] nvarchar(max) NULL;
+2026-04-27 08:52:09.340 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [ErrorLogs] ADD [DeleteAt] datetime2 NULL;
+2026-04-27 08:52:09.342 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [ErrorLogs] ADD [DeleteBy] nvarchar(max) NULL;
+2026-04-27 08:52:09.344 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [ErrorLogs] ADD [UpdatedAt] datetime2 NULL;
+2026-04-27 08:52:09.345 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [ErrorLogs] ADD [UpdatedBy] nvarchar(max) NULL;
+2026-04-27 08:52:09.347 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [AuditLogs] ADD [CreatedAt] datetime2 NOT NULL DEFAULT '0001-01-01T00:00:00.0000000';
+2026-04-27 08:52:09.348 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [AuditLogs] ADD [CreatedBy] nvarchar(max) NULL;
+2026-04-27 08:52:09.350 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [AuditLogs] ADD [DeleteAt] datetime2 NULL;
+2026-04-27 08:52:09.351 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [AuditLogs] ADD [DeleteBy] nvarchar(max) NULL;
+2026-04-27 08:52:09.353 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [AuditLogs] ADD [UpdatedAt] datetime2 NULL;
+2026-04-27 08:52:09.354 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [AuditLogs] ADD [UpdatedBy] nvarchar(max) NULL;
+2026-04-27 08:52:09.355 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20260426071850_AuditService2', N'8.0.0');
+2026-04-27 08:52:09.356 +05:30 [INF] Applying migration '20260427032157_AddAuditServiceChanges'.
+2026-04-27 08:52:09.362 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20260427032157_AddAuditServiceChanges', N'8.0.0');
+2026-04-27 11:33:11.653 +05:30 [INF] Now listening on: https://localhost:7128
+2026-04-27 11:33:11.746 +05:30 [INF] Now listening on: http://localhost:5115
+2026-04-27 11:33:12.017 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-27 11:33:12.019 +05:30 [INF] Hosting environment: Development
+2026-04-27 11:33:12.021 +05:30 [INF] Content root path: D:\SharanyaNemade_DotNet\Insurance\Insurance2\AuditService\AuditService
+2026-04-27 11:33:12.531 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger - null null
+2026-04-27 11:33:12.865 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger - 301 null null 356.6838ms
+2026-04-27 11:33:12.875 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.html - null null
+2026-04-27 11:33:13.101 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.html - 200 null text/html;charset=utf-8 226.4695ms
+2026-04-27 11:33:13.113 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-27 11:33:13.116 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-27 11:33:13.113 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.js - null null
+2026-04-27 11:33:13.133 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_vs/browserLink - null null
+2026-04-27 11:33:13.176 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.js - 200 null application/javascript;charset=utf-8 63.2732ms
+2026-04-27 11:33:13.112 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.css - null null
+2026-04-27 11:33:13.112 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - null null
+2026-04-27 11:33:13.226 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.css - 200 152 text/css 114.191ms
+2026-04-27 11:33:13.112 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - null null
+2026-04-27 11:33:13.195 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - 200 14929 application/javascript; charset=utf-8 79.262ms
+2026-04-27 11:33:13.246 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - 200 76613 text/javascript 133.5896ms
+2026-04-27 11:33:13.273 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - 200 26479 text/css 160.9616ms
+2026-04-27 11:33:13.315 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - 200 418181 text/javascript 202.2382ms
+2026-04-27 11:33:13.394 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 261.9592ms
+2026-04-27 11:33:13.663 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - null null
+2026-04-27 11:33:13.718 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 56.5882ms
+2026-04-27 11:33:13.731 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/favicon-32x32.png - null null
+2026-04-27 11:33:13.764 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/favicon-32x32.png - 200 628 image/png 44.3252ms

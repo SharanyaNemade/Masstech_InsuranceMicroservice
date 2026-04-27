@@ -1,0 +1,856 @@
+2026-04-26 11:29:29.489 +05:30 [INF] Executed DbCommand (1,906ms) [Parameters=[], CommandType='"Text"', CommandTimeout='60']
+CREATE DATABASE [AuditMicroDB];
+2026-04-26 11:29:31.004 +05:30 [INF] Executed DbCommand (1,254ms) [Parameters=[], CommandType='"Text"', CommandTimeout='60']
+IF SERVERPROPERTY('EngineEdition') <> 5
+BEGIN
+    ALTER DATABASE [AuditMicroDB] SET READ_COMMITTED_SNAPSHOT ON;
+END;
+2026-04-26 11:29:31.237 +05:30 [INF] Executed DbCommand (55ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-04-26 11:29:31.526 +05:30 [INF] Executed DbCommand (68ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [__EFMigrationsHistory] (
+    [MigrationId] nvarchar(150) NOT NULL,
+    [ProductVersion] nvarchar(32) NOT NULL,
+    CONSTRAINT [PK___EFMigrationsHistory] PRIMARY KEY ([MigrationId])
+);
+2026-04-26 11:29:31.529 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-04-26 11:29:31.561 +05:30 [INF] Executed DbCommand (28ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-04-26 11:29:32.016 +05:30 [INF] Executed DbCommand (452ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-04-26 11:29:32.059 +05:30 [INF] Applying migration '20260426055524_AuditService'.
+2026-04-26 11:29:32.284 +05:30 [INF] Executed DbCommand (120ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [AuditLogs] (
+    [LogId] int NOT NULL IDENTITY,
+    [ServiceName] nvarchar(100) NOT NULL,
+    [Action] nvarchar(100) NOT NULL,
+    [UserId] nvarchar(50) NULL,
+    [Timestamp] datetime2 NOT NULL,
+    [Details] nvarchar(max) NULL,
+    CONSTRAINT [PK_AuditLogs] PRIMARY KEY ([LogId])
+);
+2026-04-26 11:29:32.324 +05:30 [INF] Executed DbCommand (39ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [ErrorLogs] (
+    [ErrorId] int NOT NULL IDENTITY,
+    [ServiceName] nvarchar(100) NOT NULL,
+    [ErrorMessage] nvarchar(max) NOT NULL,
+    [StackTrace] nvarchar(max) NULL,
+    [CreatedAt] datetime2 NOT NULL,
+    CONSTRAINT [PK_ErrorLogs] PRIMARY KEY ([ErrorId])
+);
+2026-04-26 11:29:32.349 +05:30 [INF] Executed DbCommand (25ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20260426055524_AuditService', N'8.0.0');
+2026-04-26 11:38:25.417 +05:30 [INF] Now listening on: https://localhost:7128
+2026-04-26 11:38:26.099 +05:30 [INF] Now listening on: http://localhost:5115
+2026-04-26 11:38:26.800 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-26 11:38:26.801 +05:30 [INF] Hosting environment: Development
+2026-04-26 11:38:26.802 +05:30 [INF] Content root path: D:\Masstech\Microservice\Insurance2\AuditService\AuditService
+2026-04-26 11:38:54.699 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.html - null null
+2026-04-26 11:38:57.937 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.html - 304 null null 3320.3725ms
+2026-04-26 11:38:58.810 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-26 11:38:58.917 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.css - null null
+2026-04-26 11:38:58.918 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-26 11:38:58.920 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - null null
+2026-04-26 11:38:58.918 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - null null
+2026-04-26 11:38:58.920 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 109.8919ms
+2026-04-26 11:38:59.519 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.css - 304 null null 601.469ms
+2026-04-26 11:38:59.519 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - 304 null null 601.3765ms
+2026-04-26 11:38:59.519 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - 304 null null 601.2284ms
+2026-04-26 11:38:59.523 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.js - null null
+2026-04-26 11:38:59.526 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_vs/browserLink - null null
+2026-04-26 11:38:59.533 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.js - 304 null null 9.7344ms
+2026-04-26 11:38:59.854 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - 304 null null 934.1405ms
+2026-04-26 11:39:03.387 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 3860.5772ms
+2026-04-26 11:39:03.872 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - null null
+2026-04-26 11:39:04.306 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 434.3677ms
+2026-04-26 11:40:53.669 +05:30 [INF] Now listening on: https://localhost:7128
+2026-04-26 11:40:53.929 +05:30 [INF] Now listening on: http://localhost:5115
+2026-04-26 11:40:54.259 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-26 11:40:54.261 +05:30 [INF] Hosting environment: Development
+2026-04-26 11:40:54.262 +05:30 [INF] Content root path: D:\Masstech\Microservice\Insurance2\AuditService\AuditService
+2026-04-26 11:40:57.930 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.html - null null
+2026-04-26 11:40:58.959 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.html - 304 null null 1058.0794ms
+2026-04-26 11:40:59.131 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.css - null null
+2026-04-26 11:40:59.132 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-26 11:40:59.132 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.js - null null
+2026-04-26 11:40:59.131 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - null null
+2026-04-26 11:40:59.133 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - null null
+2026-04-26 11:40:59.142 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.js - 304 null null 9.7033ms
+2026-04-26 11:40:59.149 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-26 11:40:59.209 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_vs/browserLink - null null
+2026-04-26 11:40:59.380 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - 304 null null 247.5333ms
+2026-04-26 11:40:59.380 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - 304 null null 248.7097ms
+2026-04-26 11:40:59.380 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - 304 null null 247.812ms
+2026-04-26 11:40:59.399 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 249.7256ms
+2026-04-26 11:40:59.380 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.css - 304 null null 248.5844ms
+2026-04-26 11:40:59.453 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 243.9025ms
+2026-04-26 11:40:59.729 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - null null
+2026-04-26 11:40:59.758 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 29.6902ms
+2026-04-26 11:54:02.181 +05:30 [INF] Now listening on: https://localhost:7128
+2026-04-26 11:54:02.464 +05:30 [INF] Now listening on: http://localhost:5115
+2026-04-26 11:54:04.834 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-26 11:54:04.837 +05:30 [INF] Hosting environment: Development
+2026-04-26 11:54:04.839 +05:30 [INF] Content root path: D:\Masstech\Microservice\Insurance2\AuditService\AuditService
+2026-04-26 11:54:06.922 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.html - null null
+2026-04-26 11:54:09.607 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.html - 304 null null 2837.608ms
+2026-04-26 11:54:09.706 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-26 11:54:09.706 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - null null
+2026-04-26 11:54:09.706 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.css - null null
+2026-04-26 11:54:09.706 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - null null
+2026-04-26 11:54:09.706 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.js - null null
+2026-04-26 11:54:09.722 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.js - 304 null null 15.6213ms
+2026-04-26 11:54:09.725 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-26 11:54:10.046 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - 304 null null 340.7363ms
+2026-04-26 11:54:10.046 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.css - 304 null null 340.6345ms
+2026-04-26 11:54:10.046 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - 304 null null 340.6088ms
+2026-04-26 11:54:10.054 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - 304 null null 348.1496ms
+2026-04-26 11:54:10.059 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 334.336ms
+2026-04-26 11:54:10.060 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_vs/browserLink - null null
+2026-04-26 11:54:10.248 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 188.2838ms
+2026-04-26 11:54:10.559 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - null null
+2026-04-26 11:54:10.696 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 137.7516ms
+2026-04-26 12:05:29.933 +05:30 [INF] Now listening on: https://localhost:7128
+2026-04-26 12:05:30.097 +05:30 [INF] Now listening on: http://localhost:5115
+2026-04-26 12:05:32.897 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-26 12:05:32.899 +05:30 [INF] Hosting environment: Development
+2026-04-26 12:05:32.902 +05:30 [INF] Content root path: D:\Masstech\Microservice\Insurance2\AuditService\AuditService
+2026-04-26 12:05:33.534 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.html - null null
+2026-04-26 12:05:34.376 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.html - 304 null null 875.7548ms
+2026-04-26 12:05:34.436 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - null null
+2026-04-26 12:05:34.436 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.css - null null
+2026-04-26 12:05:34.436 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.js - null null
+2026-04-26 12:05:34.436 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - null null
+2026-04-26 12:05:34.454 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.js - 304 null null 18.156ms
+2026-04-26 12:05:34.460 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-26 12:05:34.467 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-26 12:05:34.501 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 33.5044ms
+2026-04-26 12:05:34.711 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - 304 null null 276.0505ms
+2026-04-26 12:05:34.711 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - 304 null null 251.3132ms
+2026-04-26 12:05:34.712 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.css - 304 null null 276.2043ms
+2026-04-26 12:05:34.714 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - 304 null null 278.3722ms
+2026-04-26 12:05:34.718 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_vs/browserLink - null null
+2026-04-26 12:05:34.853 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 135.5758ms
+2026-04-26 12:05:34.971 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - null null
+2026-04-26 12:05:34.985 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.5525ms
+2026-04-26 12:10:53.649 +05:30 [INF] Now listening on: https://localhost:7128
+2026-04-26 12:10:53.730 +05:30 [INF] Now listening on: http://localhost:5115
+2026-04-26 12:10:53.941 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-26 12:10:53.942 +05:30 [INF] Hosting environment: Development
+2026-04-26 12:10:53.943 +05:30 [INF] Content root path: D:\Masstech\Microservice\Insurance2\AuditService\AuditService
+2026-04-26 12:10:56.650 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.html - null null
+2026-04-26 12:10:57.526 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.html - 304 null null 903.8145ms
+2026-04-26 12:10:57.569 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - null null
+2026-04-26 12:10:57.569 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.css - null null
+2026-04-26 12:10:57.569 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-26 12:10:57.569 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - null null
+2026-04-26 12:10:57.575 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-26 12:10:57.598 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.js - null null
+2026-04-26 12:10:57.604 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.js - 304 null null 5.5167ms
+2026-04-26 12:10:57.608 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_vs/browserLink - null null
+2026-04-26 12:10:57.740 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.css - 304 null null 170.8076ms
+2026-04-26 12:10:57.740 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - 304 null null 164.9375ms
+2026-04-26 12:10:57.740 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - 304 null null 172.2093ms
+2026-04-26 12:10:57.740 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - 304 null null 170.8695ms
+2026-04-26 12:10:57.750 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 180.8703ms
+2026-04-26 12:10:57.777 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 168.8164ms
+2026-04-26 12:10:58.182 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - null null
+2026-04-26 12:10:58.207 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 25.2163ms
+2026-04-26 12:27:43.179 +05:30 [INF] Now listening on: https://localhost:7128
+2026-04-26 12:27:43.393 +05:30 [INF] Now listening on: http://localhost:5115
+2026-04-26 12:27:43.612 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-26 12:27:43.614 +05:30 [INF] Hosting environment: Development
+2026-04-26 12:27:43.615 +05:30 [INF] Content root path: D:\Masstech\Microservice\Insurance2\AuditService\AuditService
+2026-04-26 12:27:48.210 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.html - null null
+2026-04-26 12:27:49.439 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.html - 304 null null 1315.9919ms
+2026-04-26 12:27:49.522 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - null null
+2026-04-26 12:27:49.522 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.css - null null
+2026-04-26 12:27:49.522 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-26 12:27:49.522 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - null null
+2026-04-26 12:27:49.522 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.js - null null
+2026-04-26 12:27:49.538 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.js - 304 null null 15.2705ms
+2026-04-26 12:27:49.541 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-26 12:27:49.569 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_vs/browserLink - null null
+2026-04-26 12:27:50.013 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - 304 null null 491.4176ms
+2026-04-26 12:27:50.014 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.css - 304 null null 492.3971ms
+2026-04-26 12:27:50.013 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - 304 null null 491.8936ms
+2026-04-26 12:27:50.029 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 487.7609ms
+2026-04-26 12:27:50.019 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - 304 null null 497.4263ms
+2026-04-26 12:27:50.056 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 487.1242ms
+2026-04-26 12:27:50.297 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - null null
+2026-04-26 12:27:50.418 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 121.9163ms
+2026-04-26 12:31:04.051 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/audit/getall - null null
+2026-04-26 12:31:04.105 +05:30 [INF] Executing endpoint 'AuditService.Controllers.AuditController.GetAllAuditLogs (AuditService)'
+2026-04-26 12:31:04.225 +05:30 [INF] Route matched with {action = "GetAllAuditLogs", controller = "Audit"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[AuditService.Application.DTO.AuditLogResponseDTO]]] GetAllAuditLogs() on controller AuditService.Controllers.AuditController (AuditService).
+2026-04-26 12:31:08.933 +05:30 [INF] Executed DbCommand (259ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[LogId], [a].[ServiceName], [a].[Action], [a].[UserId], [a].[Timestamp], [a].[Details]
+FROM [AuditLogs] AS [a]
+ORDER BY [a].[Timestamp] DESC
+2026-04-26 12:31:09.010 +05:30 [INF] Executing OkObjectResult, writing value of type 'AuditService.Infrastructure.Service.ApiResponse`1[[System.Collections.Generic.List`1[[AuditService.Application.DTO.AuditLogResponseDTO, AuditService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-26 12:31:09.034 +05:30 [INF] Executed action AuditService.Controllers.AuditController.GetAllAuditLogs (AuditService) in 4798.3447ms
+2026-04-26 12:31:09.037 +05:30 [INF] Executed endpoint 'AuditService.Controllers.AuditController.GetAllAuditLogs (AuditService)'
+2026-04-26 12:31:09.057 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/audit/getall - 200 null application/json; charset=utf-8 5005.8982ms
+2026-04-26 12:32:03.530 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7128/audit/addAuditLog - application/json 109
+2026-04-26 12:32:03.537 +05:30 [INF] Executing endpoint 'AuditService.Controllers.AuditController.AddAuditLog (AuditService)'
+2026-04-26 12:32:03.598 +05:30 [INF] Route matched with {action = "AddAuditLog", controller = "Audit"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddAuditLog(AuditService.Application.DTO.CreateAuditLogDTO) on controller AuditService.Controllers.AuditController (AuditService).
+2026-04-26 12:32:04.396 +05:30 [ERR] Failed executing DbCommand (220ms) [Parameters=[@p0='?' (Size = 100), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime2), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (Size = 100), @p7='?' (DbType = DateTime2), @p8='?' (DbType = DateTime2), @p9='?' (Size = 4000), @p10='?' (Size = 50)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [AuditLogs] ([Action], [CreatedAt], [CreatedBy], [DeleteAt], [DeleteBy], [Details], [ServiceName], [Timestamp], [UpdatedAt], [UpdatedBy], [UserId])
+OUTPUT INSERTED.[LogId]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+2026-04-26 12:32:04.548 +05:30 [ERR] An exception occurred in the database while saving changes for context type 'AuditService.Infrastructure.Data.ApplicationDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'CreatedAt'.
+Invalid column name 'CreatedBy'.
+Invalid column name 'DeleteAt'.
+Invalid column name 'DeleteBy'.
+Invalid column name 'UpdatedAt'.
+Invalid column name 'UpdatedBy'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__209_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:7dfff662-9283-4f25-bd0b-4dc4cbd8a383
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'CreatedAt'.
+Invalid column name 'CreatedBy'.
+Invalid column name 'DeleteAt'.
+Invalid column name 'DeleteBy'.
+Invalid column name 'UpdatedAt'.
+Invalid column name 'UpdatedBy'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__209_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:7dfff662-9283-4f25-bd0b-4dc4cbd8a383
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2026-04-26 12:32:05.107 +05:30 [INF] Executed action AuditService.Controllers.AuditController.AddAuditLog (AuditService) in 1506.5617ms
+2026-04-26 12:32:05.123 +05:30 [INF] Executed endpoint 'AuditService.Controllers.AuditController.AddAuditLog (AuditService)'
+2026-04-26 12:32:05.170 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'CreatedAt'.
+Invalid column name 'CreatedBy'.
+Invalid column name 'DeleteAt'.
+Invalid column name 'DeleteBy'.
+Invalid column name 'UpdatedAt'.
+Invalid column name 'UpdatedBy'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__209_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:7dfff662-9283-4f25-bd0b-4dc4cbd8a383
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at AuditService.Infrastructure.Service.AuditLogService.AddAsync(CreateAuditLogDTO dto) in D:\Masstech\Microservice\Insurance2\AuditService\AuditService.Infrastructure\Service\AuditLogService.cs:line 51
+   at AuditService.Controllers.AuditController.AddAuditLog(CreateAuditLogDTO dto) in D:\Masstech\Microservice\Insurance2\AuditService\AuditService\Controllers\AuditController.cs:line 51
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-04-26 12:32:05.318 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7128/audit/addAuditLog - 500 null text/plain; charset=utf-8 1787.7958ms
+2026-04-26 12:32:42.885 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7128/audit/addAuditLog - application/json 109
+2026-04-26 12:32:42.898 +05:30 [INF] Executing endpoint 'AuditService.Controllers.AuditController.AddAuditLog (AuditService)'
+2026-04-26 12:32:42.900 +05:30 [INF] Route matched with {action = "AddAuditLog", controller = "Audit"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddAuditLog(AuditService.Application.DTO.CreateAuditLogDTO) on controller AuditService.Controllers.AuditController (AuditService).
+2026-04-26 12:32:43.049 +05:30 [ERR] Failed executing DbCommand (7ms) [Parameters=[@p0='?' (Size = 100), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime2), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (Size = 100), @p7='?' (DbType = DateTime2), @p8='?' (DbType = DateTime2), @p9='?' (Size = 4000), @p10='?' (Size = 50)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [AuditLogs] ([Action], [CreatedAt], [CreatedBy], [DeleteAt], [DeleteBy], [Details], [ServiceName], [Timestamp], [UpdatedAt], [UpdatedBy], [UserId])
+OUTPUT INSERTED.[LogId]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+2026-04-26 12:32:43.058 +05:30 [ERR] An exception occurred in the database while saving changes for context type 'AuditService.Infrastructure.Data.ApplicationDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'CreatedAt'.
+Invalid column name 'CreatedBy'.
+Invalid column name 'DeleteAt'.
+Invalid column name 'DeleteBy'.
+Invalid column name 'UpdatedAt'.
+Invalid column name 'UpdatedBy'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__209_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:7dfff662-9283-4f25-bd0b-4dc4cbd8a383
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'CreatedAt'.
+Invalid column name 'CreatedBy'.
+Invalid column name 'DeleteAt'.
+Invalid column name 'DeleteBy'.
+Invalid column name 'UpdatedAt'.
+Invalid column name 'UpdatedBy'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__209_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:7dfff662-9283-4f25-bd0b-4dc4cbd8a383
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2026-04-26 12:32:43.441 +05:30 [INF] Executed action AuditService.Controllers.AuditController.AddAuditLog (AuditService) in 538.0002ms
+2026-04-26 12:32:43.444 +05:30 [INF] Executed endpoint 'AuditService.Controllers.AuditController.AddAuditLog (AuditService)'
+2026-04-26 12:32:43.448 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'CreatedAt'.
+Invalid column name 'CreatedBy'.
+Invalid column name 'DeleteAt'.
+Invalid column name 'DeleteBy'.
+Invalid column name 'UpdatedAt'.
+Invalid column name 'UpdatedBy'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__209_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:7dfff662-9283-4f25-bd0b-4dc4cbd8a383
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at AuditService.Infrastructure.Service.AuditLogService.AddAsync(CreateAuditLogDTO dto) in D:\Masstech\Microservice\Insurance2\AuditService\AuditService.Infrastructure\Service\AuditLogService.cs:line 51
+   at AuditService.Controllers.AuditController.AddAuditLog(CreateAuditLogDTO dto) in D:\Masstech\Microservice\Insurance2\AuditService\AuditService\Controllers\AuditController.cs:line 51
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-04-26 12:32:43.502 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7128/audit/addAuditLog - 500 null text/plain; charset=utf-8 617.1736ms
+2026-04-26 12:50:27.851 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-04-26 12:50:28.139 +05:30 [INF] Executed DbCommand (218ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-04-26 12:50:28.145 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-04-26 12:50:28.146 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-04-26 12:50:28.380 +05:30 [INF] Executed DbCommand (191ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-04-26 12:50:28.405 +05:30 [INF] Applying migration '20260426071850_AuditService2'.
+2026-04-26 12:50:29.276 +05:30 [INF] Executed DbCommand (396ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [ErrorLogs] ADD [CreatedBy] nvarchar(max) NULL;
+2026-04-26 12:50:29.288 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [ErrorLogs] ADD [DeleteAt] datetime2 NULL;
+2026-04-26 12:50:29.290 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [ErrorLogs] ADD [DeleteBy] nvarchar(max) NULL;
+2026-04-26 12:50:29.291 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [ErrorLogs] ADD [UpdatedAt] datetime2 NULL;
+2026-04-26 12:50:29.292 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [ErrorLogs] ADD [UpdatedBy] nvarchar(max) NULL;
+2026-04-26 12:50:29.338 +05:30 [INF] Executed DbCommand (45ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [AuditLogs] ADD [CreatedAt] datetime2 NOT NULL DEFAULT '0001-01-01T00:00:00.0000000';
+2026-04-26 12:50:29.353 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [AuditLogs] ADD [CreatedBy] nvarchar(max) NULL;
+2026-04-26 12:50:29.355 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [AuditLogs] ADD [DeleteAt] datetime2 NULL;
+2026-04-26 12:50:29.370 +05:30 [INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [AuditLogs] ADD [DeleteBy] nvarchar(max) NULL;
+2026-04-26 12:50:29.371 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [AuditLogs] ADD [UpdatedAt] datetime2 NULL;
+2026-04-26 12:50:29.377 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [AuditLogs] ADD [UpdatedBy] nvarchar(max) NULL;
+2026-04-26 12:50:29.430 +05:30 [INF] Executed DbCommand (53ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20260426071850_AuditService2', N'8.0.0');
+2026-04-26 12:57:10.157 +05:30 [INF] Now listening on: https://localhost:7128
+2026-04-26 12:57:10.447 +05:30 [INF] Now listening on: http://localhost:5115
+2026-04-26 12:57:10.822 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-26 12:57:10.824 +05:30 [INF] Hosting environment: Development
+2026-04-26 12:57:10.825 +05:30 [INF] Content root path: D:\Masstech\Microservice\Insurance2\AuditService\AuditService
+2026-04-26 12:57:12.105 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.html - null null
+2026-04-26 12:57:12.983 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.html - 304 null null 936.7891ms
+2026-04-26 12:57:13.066 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.css - null null
+2026-04-26 12:57:13.066 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - null null
+2026-04-26 12:57:13.066 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - null null
+2026-04-26 12:57:13.097 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-26 12:57:13.097 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.js - null null
+2026-04-26 12:57:13.108 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.js - 304 null null 10.9676ms
+2026-04-26 12:57:13.150 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-26 12:57:13.675 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.css - 304 null null 608.8143ms
+2026-04-26 12:57:13.675 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - 304 null null 608.8598ms
+2026-04-26 12:57:13.675 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - 304 null null 578.4903ms
+2026-04-26 12:57:13.680 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - 304 null null 614.1496ms
+2026-04-26 12:57:13.687 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 535.153ms
+2026-04-26 12:57:13.687 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_vs/browserLink - null null
+2026-04-26 12:57:13.967 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 279.7189ms
+2026-04-26 12:57:14.708 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - null null
+2026-04-26 12:57:14.892 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 184.6879ms
+2026-04-26 12:58:33.214 +05:30 [INF] Now listening on: https://localhost:7128
+2026-04-26 12:58:33.299 +05:30 [INF] Now listening on: http://localhost:5115
+2026-04-26 12:58:33.539 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-26 12:58:33.544 +05:30 [INF] Hosting environment: Development
+2026-04-26 12:58:33.545 +05:30 [INF] Content root path: D:\Masstech\Microservice\Insurance2\AuditService\AuditService
+2026-04-26 12:58:35.937 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.html - null null
+2026-04-26 12:58:36.592 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.html - 304 null null 692.4541ms
+2026-04-26 12:58:36.639 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - null null
+2026-04-26 12:58:36.639 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.css - null null
+2026-04-26 12:58:36.641 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-26 12:58:36.648 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - null null
+2026-04-26 12:58:36.663 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-26 12:58:36.713 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.js - null null
+2026-04-26 12:58:36.717 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.js - 304 null null 3.74ms
+2026-04-26 12:58:36.766 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - 304 null null 125.3082ms
+2026-04-26 12:58:36.766 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.css - 304 null null 126.9937ms
+2026-04-26 12:58:36.767 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - 304 null null 127.744ms
+2026-04-26 12:58:36.767 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - 304 null null 125.0215ms
+2026-04-26 12:58:36.774 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_vs/browserLink - null null
+2026-04-26 12:58:36.780 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 117.2891ms
+2026-04-26 12:58:36.939 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 164.9195ms
+2026-04-26 12:58:37.036 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - null null
+2026-04-26 12:58:37.062 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 26.9645ms
+2026-04-26 13:01:13.484 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7128/audit/addAuditLog - application/json 128
+2026-04-26 13:01:13.540 +05:30 [INF] Executing endpoint 'AuditService.Controllers.AuditController.AddAuditLog (AuditService)'
+2026-04-26 13:01:13.662 +05:30 [INF] Route matched with {action = "AddAuditLog", controller = "Audit"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddAuditLog(AuditService.Application.DTO.CreateAuditLogDTO) on controller AuditService.Controllers.AuditController (AuditService).
+2026-04-26 13:01:17.263 +05:30 [INF] Executed DbCommand (282ms) [Parameters=[@p0='?' (Size = 100), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime2), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (Size = 100), @p7='?' (DbType = DateTime2), @p8='?' (DbType = DateTime2), @p9='?' (Size = 4000), @p10='?' (Size = 50)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [AuditLogs] ([Action], [CreatedAt], [CreatedBy], [DeleteAt], [DeleteBy], [Details], [ServiceName], [Timestamp], [UpdatedAt], [UpdatedBy], [UserId])
+OUTPUT INSERTED.[LogId]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+2026-04-26 13:01:17.438 +05:30 [INF] Executing OkObjectResult, writing value of type 'AuditService.Infrastructure.Service.ApiResponse`1[[AuditService.Application.DTO.CreateAuditLogDTO, AuditService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 13:01:17.460 +05:30 [INF] Executed action AuditService.Controllers.AuditController.AddAuditLog (AuditService) in 3788.6302ms
+2026-04-26 13:01:17.463 +05:30 [INF] Executed endpoint 'AuditService.Controllers.AuditController.AddAuditLog (AuditService)'
+2026-04-26 13:01:17.478 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7128/audit/addAuditLog - 200 null application/json; charset=utf-8 3995.0448ms
+2026-04-26 13:05:07.717 +05:30 [INF] Now listening on: https://localhost:7128
+2026-04-26 13:05:07.786 +05:30 [INF] Now listening on: http://localhost:5115
+2026-04-26 13:05:08.000 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-26 13:05:08.002 +05:30 [INF] Hosting environment: Development
+2026-04-26 13:05:08.003 +05:30 [INF] Content root path: D:\Masstech\Microservice\Insurance2\AuditService\AuditService
+2026-04-26 13:05:10.342 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.html - null null
+2026-04-26 13:05:10.748 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.html - 304 null null 427.9429ms
+2026-04-26 13:05:10.800 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - null null
+2026-04-26 13:05:10.800 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.css - null null
+2026-04-26 13:05:10.800 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-26 13:05:10.801 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-26 13:05:10.800 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - null null
+2026-04-26 13:05:10.833 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.js - null null
+2026-04-26 13:05:10.836 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.css - 304 null null 35.8982ms
+2026-04-26 13:05:10.836 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - 304 null null 36.4557ms
+2026-04-26 13:05:10.836 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - 304 null null 35.4781ms
+2026-04-26 13:05:10.837 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.js - 304 null null 4.4106ms
+2026-04-26 13:05:10.839 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - 304 null null 38.984ms
+2026-04-26 13:05:10.839 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_vs/browserLink - null null
+2026-04-26 13:05:10.866 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 66.7925ms
+2026-04-26 13:05:11.068 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 229.0209ms
+2026-04-26 13:05:11.176 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - null null
+2026-04-26 13:05:11.228 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 52.2351ms
+2026-04-26 13:06:02.143 +05:30 [INF] Request starting HTTP/2 PUT https://localhost:7128/audit/updateAuditLog/1 - application/json 128
+2026-04-26 13:06:02.173 +05:30 [INF] Executing endpoint 'AuditService.Controllers.AuditController.UpdateAuditLog (AuditService)'
+2026-04-26 13:06:02.268 +05:30 [INF] Route matched with {action = "UpdateAuditLog", controller = "Audit"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateAuditLog(Int32, AuditService.Application.DTO.CreateAuditLogDTO) on controller AuditService.Controllers.AuditController (AuditService).
+2026-04-26 13:06:04.976 +05:30 [INF] Executed DbCommand (106ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[LogId], [a].[Action], [a].[CreatedAt], [a].[CreatedBy], [a].[DeleteAt], [a].[DeleteBy], [a].[Details], [a].[ServiceName], [a].[Timestamp], [a].[UpdatedAt], [a].[UpdatedBy], [a].[UserId]
+FROM [AuditLogs] AS [a]
+WHERE [a].[LogId] = @__p_0
+2026-04-26 13:06:05.384 +05:30 [INF] Executed DbCommand (71ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (DbType = DateTime2), @p1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AuditLogs] SET [UpdatedAt] = @p0, [UpdatedBy] = @p1
+OUTPUT 1
+WHERE [LogId] = @p2;
+2026-04-26 13:06:05.435 +05:30 [INF] Executing OkObjectResult, writing value of type 'AuditService.Infrastructure.Service.ApiResponse`1[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-26 13:06:05.465 +05:30 [INF] Executed action AuditService.Controllers.AuditController.UpdateAuditLog (AuditService) in 3174.8009ms
+2026-04-26 13:06:05.467 +05:30 [INF] Executed endpoint 'AuditService.Controllers.AuditController.UpdateAuditLog (AuditService)'
+2026-04-26 13:06:05.496 +05:30 [INF] Request finished HTTP/2 PUT https://localhost:7128/audit/updateAuditLog/1 - 200 null application/json; charset=utf-8 3353.212ms
+2026-04-26 13:06:47.426 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/audit/getall - null null
+2026-04-26 13:06:47.434 +05:30 [INF] Executing endpoint 'AuditService.Controllers.AuditController.GetAllAuditLogs (AuditService)'
+2026-04-26 13:06:47.450 +05:30 [INF] Route matched with {action = "GetAllAuditLogs", controller = "Audit"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[AuditService.Application.DTO.AuditLogResponseDTO]]] GetAllAuditLogs() on controller AuditService.Controllers.AuditController (AuditService).
+2026-04-26 13:06:47.734 +05:30 [INF] Executed DbCommand (83ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[LogId], [a].[ServiceName], [a].[Action], [a].[UserId], [a].[Timestamp], [a].[Details]
+FROM [AuditLogs] AS [a]
+WHERE [a].[DeleteAt] IS NULL
+ORDER BY [a].[Timestamp] DESC
+2026-04-26 13:06:47.745 +05:30 [INF] Executing OkObjectResult, writing value of type 'AuditService.Infrastructure.Service.ApiResponse`1[[System.Collections.Generic.List`1[[AuditService.Application.DTO.AuditLogResponseDTO, AuditService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-26 13:06:47.808 +05:30 [INF] Executed action AuditService.Controllers.AuditController.GetAllAuditLogs (AuditService) in 350.5576ms
+2026-04-26 13:06:47.811 +05:30 [INF] Executed endpoint 'AuditService.Controllers.AuditController.GetAllAuditLogs (AuditService)'
+2026-04-26 13:06:47.813 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/audit/getall - 200 null application/json; charset=utf-8 387.476ms
+2026-04-26 13:06:55.676 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/audit/getByid/1 - null null
+2026-04-26 13:06:55.685 +05:30 [INF] Executing endpoint 'AuditService.Controllers.AuditController.GetAuditLogById (AuditService)'
+2026-04-26 13:06:55.699 +05:30 [INF] Route matched with {action = "GetAuditLogById", controller = "Audit"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[AuditService.Infrastructure.Service.ApiResponse`1[AuditService.Application.DTO.AuditLogResponseDTO]]] GetAuditLogById(Int32) on controller AuditService.Controllers.AuditController (AuditService).
+2026-04-26 13:06:55.880 +05:30 [INF] Executed DbCommand (18ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[LogId], [a].[Action], [a].[CreatedAt], [a].[CreatedBy], [a].[DeleteAt], [a].[DeleteBy], [a].[Details], [a].[ServiceName], [a].[Timestamp], [a].[UpdatedAt], [a].[UpdatedBy], [a].[UserId]
+FROM [AuditLogs] AS [a]
+WHERE [a].[LogId] = @__id_0 AND [a].[DeleteAt] IS NULL
+2026-04-26 13:06:55.887 +05:30 [INF] Executing OkObjectResult, writing value of type 'AuditService.Infrastructure.Service.ApiResponse`1[[AuditService.Application.DTO.AuditLogResponseDTO, AuditService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 13:06:55.890 +05:30 [INF] Executed action AuditService.Controllers.AuditController.GetAuditLogById (AuditService) in 184.7008ms
+2026-04-26 13:06:55.892 +05:30 [INF] Executed endpoint 'AuditService.Controllers.AuditController.GetAuditLogById (AuditService)'
+2026-04-26 13:06:55.893 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/audit/getByid/1 - 200 null application/json; charset=utf-8 217.4128ms
+2026-04-26 13:26:09.030 +05:30 [INF] Now listening on: https://localhost:7128
+2026-04-26 13:26:09.115 +05:30 [INF] Now listening on: http://localhost:5115
+2026-04-26 13:26:09.375 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-26 13:26:09.376 +05:30 [INF] Hosting environment: Development
+2026-04-26 13:26:09.377 +05:30 [INF] Content root path: D:\Masstech\Microservice\Insurance2\AuditService\AuditService
+2026-04-26 13:26:16.900 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.html - null null
+2026-04-26 13:26:18.026 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.html - 304 null null 1168.9592ms
+2026-04-26 13:26:19.201 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - null null
+2026-04-26 13:26:19.218 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-26 13:26:19.217 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.css - null null
+2026-04-26 13:26:19.217 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - null null
+2026-04-26 13:26:19.218 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-26 13:26:19.350 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.css - 304 null null 133.4843ms
+2026-04-26 13:26:19.362 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.js - null null
+2026-04-26 13:26:19.366 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.js - 304 null null 3.6216ms
+2026-04-26 13:26:19.384 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 166.3633ms
+2026-04-26 13:26:19.406 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - 304 null null 205.8174ms
+2026-04-26 13:26:19.452 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - 304 null null 234.8881ms
+2026-04-26 13:26:19.711 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_vs/browserLink - null null
+2026-04-26 13:26:19.827 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 116.9189ms
+2026-04-26 13:26:20.293 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - 304 null null 1075.4741ms
+2026-04-26 13:26:24.342 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - null null
+2026-04-26 13:26:24.384 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 42.78ms
+2026-04-26 13:58:46.151 +05:30 [INF] Now listening on: https://localhost:7128
+2026-04-26 13:58:46.311 +05:30 [INF] Now listening on: http://localhost:5115
+2026-04-26 13:58:46.670 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-26 13:58:46.671 +05:30 [INF] Hosting environment: Development
+2026-04-26 13:58:46.673 +05:30 [INF] Content root path: D:\Masstech\Microservice\Insurance2\AuditService\AuditService
+2026-04-26 13:58:53.381 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.html - null null
+2026-04-26 13:58:54.362 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.html - 304 null null 1043.1746ms
+2026-04-26 13:58:54.611 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-26 13:58:54.611 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - null null
+2026-04-26 13:58:54.611 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.css - null null
+2026-04-26 13:58:54.623 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.js - null null
+2026-04-26 13:58:54.630 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - null null
+2026-04-26 13:58:54.631 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.js - 304 null null 8.0953ms
+2026-04-26 13:58:54.635 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-26 13:58:54.660 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_vs/browserLink - null null
+2026-04-26 13:58:54.797 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.css - 304 null null 185.9813ms
+2026-04-26 13:58:54.797 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - 304 null null 185.9813ms
+2026-04-26 13:58:54.797 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - 304 null null 161.9102ms
+2026-04-26 13:58:54.805 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - 304 null null 175.3385ms
+2026-04-26 13:58:54.805 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 194.3097ms
+2026-04-26 13:58:54.835 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 175.2642ms
+2026-04-26 13:58:55.080 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - null null
+2026-04-26 13:58:55.168 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 87.9326ms
+2026-04-26 14:08:30.418 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - null null
+2026-04-26 14:08:30.503 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 90.5019ms
+2026-04-26 14:08:33.218 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/favicon.ico - null null
+2026-04-26 14:08:33.258 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/favicon.ico - 404 0 null 40.1222ms
+2026-04-26 14:08:33.304 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7128/favicon.ico, Response status code: 404
+2026-04-26 14:45:41.258 +05:30 [INF] Now listening on: https://localhost:7128
+2026-04-26 14:45:41.648 +05:30 [INF] Now listening on: http://localhost:5115
+2026-04-26 14:45:45.168 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-26 14:45:45.170 +05:30 [INF] Hosting environment: Development
+2026-04-26 14:45:45.172 +05:30 [INF] Content root path: D:\Masstech\Microservice\Insurance2\AuditService\AuditService
+2026-04-26 14:45:47.248 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.html - null null
+2026-04-26 14:45:49.118 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.html - 304 null null 1934.6849ms
+2026-04-26 14:45:49.237 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-26 14:45:49.237 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.js - null null
+2026-04-26 14:45:49.237 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - null null
+2026-04-26 14:45:49.237 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - null null
+2026-04-26 14:45:49.237 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.css - null null
+2026-04-26 14:45:49.247 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.js - 304 null null 10.3342ms
+2026-04-26 14:45:49.258 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-26 14:45:49.405 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 146.5638ms
+2026-04-26 14:45:49.412 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_vs/browserLink - null null
+2026-04-26 14:45:49.725 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.css - 304 null null 487.8865ms
+2026-04-26 14:45:49.725 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - 304 null null 488.2345ms
+2026-04-26 14:45:49.725 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - 304 null null 488.9277ms
+2026-04-26 14:45:49.843 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 431.5217ms
+2026-04-26 14:45:49.874 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - 304 null null 636.9688ms
+2026-04-26 14:45:50.461 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - null null
+2026-04-26 14:45:50.613 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 152.22ms
+2026-04-26 14:46:05.348 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/error/getall - null null
+2026-04-26 14:46:05.485 +05:30 [INF] Executing endpoint 'AuditService.Controllers.ErrorController.GetAllErrors (AuditService)'
+2026-04-26 14:46:06.516 +05:30 [INF] Route matched with {action = "GetAllErrors", controller = "Error"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[AuditService.Domain.Models.ErrorLogs]]] GetAllErrors() on controller AuditService.Controllers.ErrorController (AuditService).
+2026-04-26 14:46:15.634 +05:30 [INF] Executed DbCommand (411ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [e].[ErrorId], [e].[CreatedAt], [e].[CreatedBy], [e].[DeleteAt], [e].[DeleteBy], [e].[ErrorMessage], [e].[ServiceName], [e].[StackTrace], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [ErrorLogs] AS [e]
+ORDER BY [e].[CreatedAt] DESC
+2026-04-26 14:46:15.710 +05:30 [INF] Executing OkObjectResult, writing value of type 'AuditService.Infrastructure.Service.ApiResponse`1[[System.Collections.Generic.List`1[[AuditService.Domain.Models.ErrorLogs, AuditService.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-26 14:46:15.758 +05:30 [INF] Executed action AuditService.Controllers.ErrorController.GetAllErrors (AuditService) in 9203.3328ms
+2026-04-26 14:46:15.761 +05:30 [INF] Executed endpoint 'AuditService.Controllers.ErrorController.GetAllErrors (AuditService)'
+2026-04-26 14:46:15.776 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/error/getall - 200 null application/json; charset=utf-8 10427.8215ms
+2026-04-26 15:17:21.521 +05:30 [INF] Now listening on: https://localhost:7128
+2026-04-26 15:17:21.701 +05:30 [INF] Now listening on: http://localhost:5115
+2026-04-26 15:17:22.101 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-26 15:17:22.116 +05:30 [INF] Hosting environment: Development
+2026-04-26 15:17:22.150 +05:30 [INF] Content root path: D:\Masstech\Microservice\Insurance2\AuditService\AuditService
+2026-04-26 15:17:27.234 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.html - null null
+2026-04-26 15:17:28.716 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.html - 304 null null 1551.3512ms
+2026-04-26 15:17:28.837 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-26 15:17:28.837 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - null null
+2026-04-26 15:17:28.837 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - null null
+2026-04-26 15:17:28.852 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.css - null null
+2026-04-26 15:17:28.857 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-26 15:17:28.923 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.js - null null
+2026-04-26 15:17:28.929 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.js - 304 null null 5.5757ms
+2026-04-26 15:17:29.072 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.css - 304 null null 220.2846ms
+2026-04-26 15:17:29.072 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - 304 null null 235.1722ms
+2026-04-26 15:17:29.072 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - 304 null null 215.3749ms
+2026-04-26 15:17:29.075 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - 304 null null 237.2974ms
+2026-04-26 15:17:29.081 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 244.1176ms
+2026-04-26 15:17:29.085 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_vs/browserLink - null null
+2026-04-26 15:17:29.199 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 114.4599ms
+2026-04-26 15:17:29.353 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - null null
+2026-04-26 15:17:29.433 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 80.582ms
+2026-04-26 15:35:14.832 +05:30 [INF] Now listening on: https://localhost:7128
+2026-04-26 15:35:15.059 +05:30 [INF] Now listening on: http://localhost:5115
+2026-04-26 15:35:15.475 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-26 15:35:15.481 +05:30 [INF] Hosting environment: Development
+2026-04-26 15:35:15.482 +05:30 [INF] Content root path: D:\Masstech\Microservice\Insurance2\AuditService\AuditService
+2026-04-26 15:35:19.683 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.html - null null
+2026-04-26 15:35:21.723 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - null null
+2026-04-26 15:35:21.723 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.css - null null
+2026-04-26 15:35:21.723 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - null null
+2026-04-26 15:35:21.724 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-26 15:35:21.725 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.html - 304 null null 2117.6504ms
+2026-04-26 15:35:21.779 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.js - null null
+2026-04-26 15:35:21.785 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.js - 304 null null 5.7488ms
+2026-04-26 15:35:21.790 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-26 15:35:22.025 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - 304 null null 302.0045ms
+2026-04-26 15:35:22.025 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.css - 304 null null 302.1314ms
+2026-04-26 15:35:22.025 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - 304 null null 301.3475ms
+2026-04-26 15:35:22.025 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - 304 null null 302.2836ms
+2026-04-26 15:35:22.073 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_vs/browserLink - null null
+2026-04-26 15:35:22.077 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 286.9606ms
+2026-04-26 15:35:22.212 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 138.4709ms
+2026-04-26 15:35:22.297 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - null null
+2026-04-26 15:35:22.393 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 96.0267ms
+2026-04-26 15:36:44.790 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7128/error/addErrorLog - application/json 241
+2026-04-26 15:36:44.833 +05:30 [INF] Executing endpoint 'AuditService.Controllers.ErrorController.AddErrorLog (AuditService)'
+2026-04-26 15:36:44.966 +05:30 [INF] Route matched with {action = "AddErrorLog", controller = "Error"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddErrorLog(AuditService.Application.DTO.CreateErrorLogDTO) on controller AuditService.Controllers.ErrorController (AuditService).
+2026-04-26 15:36:49.742 +05:30 [INF] Executed DbCommand (1,035ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (Size = 4000), @p4='?' (Size = 4000), @p5='?' (Size = 100), @p6='?' (Size = 4000), @p7='?' (DbType = DateTime2), @p8='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [ErrorLogs] ([CreatedAt], [CreatedBy], [DeleteAt], [DeleteBy], [ErrorMessage], [ServiceName], [StackTrace], [UpdatedAt], [UpdatedBy])
+OUTPUT INSERTED.[ErrorId]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+2026-04-26 15:36:49.920 +05:30 [INF] Executing OkObjectResult, writing value of type 'AuditService.Infrastructure.Service.ApiResponse`1[[AuditService.Application.DTO.CreateErrorLogDTO, AuditService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 15:36:49.949 +05:30 [INF] Executed action AuditService.Controllers.ErrorController.AddErrorLog (AuditService) in 4960.3044ms
+2026-04-26 15:36:49.951 +05:30 [INF] Executed endpoint 'AuditService.Controllers.ErrorController.AddErrorLog (AuditService)'
+2026-04-26 15:36:49.963 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7128/error/addErrorLog - 200 null application/json; charset=utf-8 5173.2774ms
+2026-04-26 15:38:13.076 +05:30 [INF] Request starting HTTP/2 PUT https://localhost:7128/error/updateErrorLog/1 - application/json 195
+2026-04-26 15:38:13.082 +05:30 [INF] Executing endpoint 'AuditService.Controllers.ErrorController.UpdateErrorLog (AuditService)'
+2026-04-26 15:38:13.117 +05:30 [INF] Route matched with {action = "UpdateErrorLog", controller = "Error"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateErrorLog(Int32, AuditService.Application.DTO.CreateErrorLogDTO) on controller AuditService.Controllers.ErrorController (AuditService).
+2026-04-26 15:38:13.305 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-04-26 15:38:13.443 +05:30 [INF] Executed action AuditService.Controllers.ErrorController.UpdateErrorLog (AuditService) in 321.7539ms
+2026-04-26 15:38:13.489 +05:30 [INF] Executed endpoint 'AuditService.Controllers.ErrorController.UpdateErrorLog (AuditService)'
+2026-04-26 15:38:13.491 +05:30 [INF] Request finished HTTP/2 PUT https://localhost:7128/error/updateErrorLog/1 - 400 null application/problem+json; charset=utf-8 415.7663ms
+2026-04-26 15:38:26.792 +05:30 [INF] Request starting HTTP/2 PUT https://localhost:7128/error/updateErrorLog/1 - application/json 191
+2026-04-26 15:38:26.796 +05:30 [INF] Executing endpoint 'AuditService.Controllers.ErrorController.UpdateErrorLog (AuditService)'
+2026-04-26 15:38:26.800 +05:30 [INF] Route matched with {action = "UpdateErrorLog", controller = "Error"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateErrorLog(Int32, AuditService.Application.DTO.CreateErrorLogDTO) on controller AuditService.Controllers.ErrorController (AuditService).
+2026-04-26 15:38:26.809 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-04-26 15:38:26.812 +05:30 [INF] Executed action AuditService.Controllers.ErrorController.UpdateErrorLog (AuditService) in 8.4751ms
+2026-04-26 15:38:26.814 +05:30 [INF] Executed endpoint 'AuditService.Controllers.ErrorController.UpdateErrorLog (AuditService)'
+2026-04-26 15:38:26.817 +05:30 [INF] Request finished HTTP/2 PUT https://localhost:7128/error/updateErrorLog/1 - 400 null application/problem+json; charset=utf-8 25.2011ms
+2026-04-26 15:38:35.905 +05:30 [INF] Request starting HTTP/2 PUT https://localhost:7128/error/updateErrorLog/1 - application/json 192
+2026-04-26 15:38:35.913 +05:30 [INF] Executing endpoint 'AuditService.Controllers.ErrorController.UpdateErrorLog (AuditService)'
+2026-04-26 15:38:35.916 +05:30 [INF] Route matched with {action = "UpdateErrorLog", controller = "Error"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateErrorLog(Int32, AuditService.Application.DTO.CreateErrorLogDTO) on controller AuditService.Controllers.ErrorController (AuditService).
+2026-04-26 15:38:37.186 +05:30 [INF] Executed DbCommand (194ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [e].[ErrorId], [e].[CreatedAt], [e].[CreatedBy], [e].[DeleteAt], [e].[DeleteBy], [e].[ErrorMessage], [e].[ServiceName], [e].[StackTrace], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [ErrorLogs] AS [e]
+WHERE [e].[ErrorId] = @__p_0
+2026-04-26 15:38:37.327 +05:30 [INF] Executed DbCommand (67ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (Size = 4000), @p1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [ErrorLogs] SET [StackTrace] = @p0, [UpdatedAt] = @p1
+OUTPUT 1
+WHERE [ErrorId] = @p2;
+2026-04-26 15:38:37.336 +05:30 [INF] Executing OkObjectResult, writing value of type 'AuditService.Infrastructure.Service.ApiResponse`1[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-26 15:38:37.342 +05:30 [INF] Executed action AuditService.Controllers.ErrorController.UpdateErrorLog (AuditService) in 1422.7025ms
+2026-04-26 15:38:37.344 +05:30 [INF] Executed endpoint 'AuditService.Controllers.ErrorController.UpdateErrorLog (AuditService)'
+2026-04-26 15:38:37.346 +05:30 [INF] Request finished HTTP/2 PUT https://localhost:7128/error/updateErrorLog/1 - 200 null application/json; charset=utf-8 1441.4896ms
+2026-04-26 15:44:28.784 +05:30 [INF] Now listening on: https://localhost:7128
+2026-04-26 15:44:29.012 +05:30 [INF] Now listening on: http://localhost:5115
+2026-04-26 15:44:29.415 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-26 15:44:29.420 +05:30 [INF] Hosting environment: Development
+2026-04-26 15:44:29.422 +05:30 [INF] Content root path: D:\Masstech\Microservice\Insurance2\AuditService\AuditService
+2026-04-26 15:44:34.358 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.html - null null
+2026-04-26 15:44:35.614 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.html - 304 null null 1328.3809ms
+2026-04-26 15:44:35.828 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.css - null null
+2026-04-26 15:44:35.832 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - null null
+2026-04-26 15:44:35.829 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-26 15:44:35.831 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-26 15:44:35.832 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - null null
+2026-04-26 15:44:35.877 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/index.js - null null
+2026-04-26 15:44:35.881 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.js - 304 null null 4.1084ms
+2026-04-26 15:44:36.335 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-standalone-preset.js - 304 null null 503.924ms
+2026-04-26 15:44:36.335 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui.css - 304 null null 503.3174ms
+2026-04-26 15:44:36.335 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/index.css - 304 null null 507.3737ms
+2026-04-26 15:44:36.341 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/swagger-ui-bundle.js - 304 null null 509.559ms
+2026-04-26 15:44:36.346 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_framework/aspnetcore-browser-refresh.js - 200 16509 application/javascript; charset=utf-8 517.4837ms
+2026-04-26 15:44:36.346 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/_vs/browserLink - null null
+2026-04-26 15:44:36.529 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 183.2817ms
+2026-04-26 15:44:37.343 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - null null
+2026-04-26 15:44:37.582 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 239.632ms
+2026-04-26 15:44:42.956 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/error/getall - null null
+2026-04-26 15:44:43.025 +05:30 [INF] Executing endpoint 'AuditService.Controllers.ErrorController.GetAllErrors (AuditService)'
+2026-04-26 15:44:43.259 +05:30 [INF] Route matched with {action = "GetAllErrors", controller = "Error"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[AuditService.Application.DTO.ErrorLogResponseDTO]]] GetAllErrors() on controller AuditService.Controllers.ErrorController (AuditService).
+2026-04-26 15:44:48.953 +05:30 [INF] Executed DbCommand (590ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [e].[ErrorId], [e].[ServiceName], [e].[ErrorMessage], [e].[StackTrace], [e].[CreatedAt]
+FROM [ErrorLogs] AS [e]
+ORDER BY [e].[CreatedAt] DESC
+2026-04-26 15:44:49.090 +05:30 [INF] Executing OkObjectResult, writing value of type 'AuditService.Infrastructure.Service.ApiResponse`1[[System.Collections.Generic.List`1[[AuditService.Application.DTO.ErrorLogResponseDTO, AuditService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-26 15:44:49.160 +05:30 [INF] Executed action AuditService.Controllers.ErrorController.GetAllErrors (AuditService) in 5888.019ms
+2026-04-26 15:44:49.163 +05:30 [INF] Executed endpoint 'AuditService.Controllers.ErrorController.GetAllErrors (AuditService)'
+2026-04-26 15:44:49.173 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/error/getall - 200 null application/json; charset=utf-8 6217.8935ms
+2026-04-26 15:45:00.475 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7128/error/getByid/1 - null null
+2026-04-26 15:45:00.487 +05:30 [INF] Executing endpoint 'AuditService.Controllers.ErrorController.GetErrorById (AuditService)'
+2026-04-26 15:45:00.524 +05:30 [INF] Route matched with {action = "GetErrorById", controller = "Error"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[AuditService.Infrastructure.Service.ApiResponse`1[AuditService.Application.DTO.ErrorLogResponseDTO]]] GetErrorById(Int32) on controller AuditService.Controllers.ErrorController (AuditService).
+2026-04-26 15:45:01.017 +05:30 [INF] Executed DbCommand (109ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [e].[ErrorId], [e].[CreatedAt], [e].[CreatedBy], [e].[DeleteAt], [e].[DeleteBy], [e].[ErrorMessage], [e].[ServiceName], [e].[StackTrace], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [ErrorLogs] AS [e]
+WHERE [e].[ErrorId] = @__p_0
+2026-04-26 15:45:01.141 +05:30 [INF] Executing OkObjectResult, writing value of type 'AuditService.Infrastructure.Service.ApiResponse`1[[AuditService.Application.DTO.ErrorLogResponseDTO, AuditService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 15:45:01.147 +05:30 [INF] Executed action AuditService.Controllers.ErrorController.GetErrorById (AuditService) in 619.2732ms
+2026-04-26 15:45:01.151 +05:30 [INF] Executed endpoint 'AuditService.Controllers.ErrorController.GetErrorById (AuditService)'
+2026-04-26 15:45:01.153 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7128/error/getByid/1 - 200 null application/json; charset=utf-8 678.1426ms
+2026-04-26 15:45:53.992 +05:30 [INF] Request starting HTTP/2 PUT https://localhost:7128/error/updateErrorLog/1 - application/json 206
+2026-04-26 15:45:53.998 +05:30 [INF] Executing endpoint 'AuditService.Controllers.ErrorController.UpdateErrorLog (AuditService)'
+2026-04-26 15:45:54.006 +05:30 [INF] Route matched with {action = "UpdateErrorLog", controller = "Error"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateErrorLog(Int32, AuditService.Application.DTO.CreateErrorLogDTO) on controller AuditService.Controllers.ErrorController (AuditService).
+2026-04-26 15:45:54.241 +05:30 [INF] Executed DbCommand (39ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [e].[ErrorId], [e].[CreatedAt], [e].[CreatedBy], [e].[DeleteAt], [e].[DeleteBy], [e].[ErrorMessage], [e].[ServiceName], [e].[StackTrace], [e].[UpdatedAt], [e].[UpdatedBy]
+FROM [ErrorLogs] AS [e]
+WHERE [e].[ErrorId] = @__p_0
+2026-04-26 15:45:54.441 +05:30 [INF] Executed DbCommand (38ms) [Parameters=[@p5='?' (DbType = Int32), @p0='?' (Size = 4000), @p1='?' (Size = 100), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime2), @p4='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [ErrorLogs] SET [ErrorMessage] = @p0, [ServiceName] = @p1, [StackTrace] = @p2, [UpdatedAt] = @p3, [UpdatedBy] = @p4
+OUTPUT 1
+WHERE [ErrorId] = @p5;
+2026-04-26 15:45:54.465 +05:30 [INF] Executing OkObjectResult, writing value of type 'AuditService.Infrastructure.Service.ApiResponse`1[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-26 15:45:54.469 +05:30 [INF] Executed action AuditService.Controllers.ErrorController.UpdateErrorLog (AuditService) in 458.4841ms
+2026-04-26 15:45:54.471 +05:30 [INF] Executed endpoint 'AuditService.Controllers.ErrorController.UpdateErrorLog (AuditService)'
+2026-04-26 15:45:54.473 +05:30 [INF] Request finished HTTP/2 PUT https://localhost:7128/error/updateErrorLog/1 - 200 null application/json; charset=utf-8 481.0108ms
+2026-04-26 15:48:11.218 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7128/error/addErrorLog - application/json 199
+2026-04-26 15:48:11.246 +05:30 [INF] Executing endpoint 'AuditService.Controllers.ErrorController.AddErrorLog (AuditService)'
+2026-04-26 15:48:11.270 +05:30 [INF] Route matched with {action = "AddErrorLog", controller = "Error"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddErrorLog(AuditService.Application.DTO.CreateErrorLogDTO) on controller AuditService.Controllers.ErrorController (AuditService).
+2026-04-26 15:48:11.468 +05:30 [INF] Executed DbCommand (107ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (Size = 4000), @p4='?' (Size = 4000), @p5='?' (Size = 100), @p6='?' (Size = 4000), @p7='?' (DbType = DateTime2), @p8='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [ErrorLogs] ([CreatedAt], [CreatedBy], [DeleteAt], [DeleteBy], [ErrorMessage], [ServiceName], [StackTrace], [UpdatedAt], [UpdatedBy])
+OUTPUT INSERTED.[ErrorId]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+2026-04-26 15:48:11.499 +05:30 [INF] Executing OkObjectResult, writing value of type 'AuditService.Infrastructure.Service.ApiResponse`1[[AuditService.Application.DTO.CreateErrorLogDTO, AuditService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 15:48:11.506 +05:30 [INF] Executed action AuditService.Controllers.ErrorController.AddErrorLog (AuditService) in 234.5507ms
+2026-04-26 15:48:11.516 +05:30 [INF] Executed endpoint 'AuditService.Controllers.ErrorController.AddErrorLog (AuditService)'
+2026-04-26 15:48:11.521 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7128/error/addErrorLog - 200 null application/json; charset=utf-8 302.5792ms
+2026-04-26 15:49:08.103 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7128/error/addErrorLog - application/json 193
+2026-04-26 15:49:08.115 +05:30 [INF] Executing endpoint 'AuditService.Controllers.ErrorController.AddErrorLog (AuditService)'
+2026-04-26 15:49:08.117 +05:30 [INF] Route matched with {action = "AddErrorLog", controller = "Error"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddErrorLog(AuditService.Application.DTO.CreateErrorLogDTO) on controller AuditService.Controllers.ErrorController (AuditService).
+2026-04-26 15:49:08.166 +05:30 [INF] Executed DbCommand (42ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (Size = 4000), @p4='?' (Size = 4000), @p5='?' (Size = 100), @p6='?' (Size = 4000), @p7='?' (DbType = DateTime2), @p8='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [ErrorLogs] ([CreatedAt], [CreatedBy], [DeleteAt], [DeleteBy], [ErrorMessage], [ServiceName], [StackTrace], [UpdatedAt], [UpdatedBy])
+OUTPUT INSERTED.[ErrorId]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+2026-04-26 15:49:08.169 +05:30 [INF] Executing OkObjectResult, writing value of type 'AuditService.Infrastructure.Service.ApiResponse`1[[AuditService.Application.DTO.CreateErrorLogDTO, AuditService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 15:49:08.171 +05:30 [INF] Executed action AuditService.Controllers.ErrorController.AddErrorLog (AuditService) in 51.5472ms
+2026-04-26 15:49:08.181 +05:30 [INF] Executed endpoint 'AuditService.Controllers.ErrorController.AddErrorLog (AuditService)'
+2026-04-26 15:49:08.183 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7128/error/addErrorLog - 200 null application/json; charset=utf-8 81.2726ms
